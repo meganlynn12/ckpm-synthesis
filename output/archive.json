@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-28",
+    "run_label": "7 AM",
+    "generated_at": "2026-11-28T20:45:47.139381+00:00",
+    "filename": "2026-11-28-2045.json",
+    "articles_processed": 10,
+    "publications": [
+      "Bulwark Takes",
+      "John Ellis from Political News Items",
+      "Heather Cox Richardson from Letters from an American",
+      "Aaron Rupar from Public Notice",
+      "The Bulwark",
+      "Michael Spencer and Andi Roach from AI Supremacy",
+      "Prof Robert Pape",
+      "Robert Reich",
+      "Scott Galloway"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-11-27",
     "run_label": "7 AM",
     "generated_at": "2026-11-27T21:49:43.620486+00:00",
