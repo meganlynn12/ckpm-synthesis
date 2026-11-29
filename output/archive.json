@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-29",
+    "run_label": "7 AM",
+    "generated_at": "2026-11-29T21:09:50.738887+00:00",
+    "filename": "2026-11-29-2109.json",
+    "articles_processed": 10,
+    "publications": [
+      "The Bulwark",
+      "Ruth Ben-Ghiat from Lucid",
+      "Bulwark Takes",
+      "Prof Robert Pape from Escalation Trap",
+      "Paul Krugman",
+      "Prof Robert Pape",
+      "AVDD",
+      "Robert Reich",
+      "Phillips P. OBrien from Phillips’s"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-11-28",
     "run_label": "7 AM",
     "generated_at": "2026-11-28T20:45:47.139381+00:00",
