@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-01",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-01T03:35:15.645854+00:00",
+    "filename": "2026-12-01-0335.json",
+    "articles_processed": 26,
+    "publications": [
+      "SCOTUSblog",
+      "John Ellis",
+      "Bill Kristol & Andrew Egger - The Bulwark",
+      "Robert Reich",
+      "The Bulwark",
+      "Tim Miller - The Bulwark",
+      "Galen Druke",
+      "Onest Network",
+      "Louie from Towards AI",
+      "Slow Boring",
+      "Heather Cox Richardson from Letters from an American",
+      "Jacob Morgan",
+      "Gabe Fleisher",
+      "Scott Galloway"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-11-29",
     "run_label": "7 AM",
     "generated_at": "2026-11-29T21:09:50.738887+00:00",
