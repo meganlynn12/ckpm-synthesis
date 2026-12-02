@@ -1,310 +1,213 @@
 {
-  "date": "2026-12-01",
-  "narrative_summary": "The political and economic landscape is increasingly defined by institutional strain, technological volatility, and internal fractures within conservative media and governance. The Trump administration faces mounting electoral and systemic fallout, highlighted by mid-term losses tied to corruption concerns, congressional scrutiny over executive actions, and growing internal fissures among MAGA influencers and would-be successors. Simultaneously, the artificial intelligence sector and its financial underpinnings show dangerous vulnerabilities, marked by Nvidia's heavy reliance on circular financing, national security hearings, and systemic AI-driven shifts in the corporate labor market. Across both domestic politics and global tech markets, unchecked institutional power and speculative growth are colliding with severe economic and legal realities.",
+  "date": "2026-12-02",
+  "narrative_summary": "Recent developments underscore a converging crisis of governance, regulatory integrity, and shifting political power across domestic and international landscapes. In Washington, the incoming Democratic congressional majority weighs accountability measures and potential impeachment proceedings against Trump administration officials amid mounting scrutiny over institutional corruption and financial entanglements involving cryptocurrency ventures. Concurrently, executive branch turbulence mirrors policy vulnerabilities elsewhere, from the dismantling of federal oversight in education and healthcare financing debates to foreign policy miscalculations regarding Iran and Ukraine. These structural fractures intersect with significant electoral realignments, highlighted by historic midterm upsets and evolving demographic coalitions that threaten entrenched partisan maps.",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "Vivian Tu Exposes the Financial Insanity Behind Influencer Culture (Plus: Ed Gresser)",
-      "url": "https://www.thebulwark.com/p/vivian-tu-exposes-the-financial-insanity",
-      "published": "2026-12-01T02:36:02+00:00",
+      "title": "Trump’s Iran Comments Leave Rubio Scrambling | Command Post",
+      "url": "https://www.thebulwark.com/p/trumps-iran-comments-leave-rubio",
+      "published": "2026-12-02T05:27:58+00:00",
       "bullets": [
-        "Catherine Rampell interviews Vivian Tu about wealth-building challenges, social media's impact on spending, and the financial realities of the tradwife trend.",
-        "Former trade official Ed Gresser discusses the failure of Trump's tariffs and potential congressional oversight."
+        "Ben Parker and Lt. Gen. Mark Hertling analyzed Donald Trump's confusing remarks on Iran made during a meeting with Azerbaijan's president.",
+        "The discussion highlighted the diplomatic fallout resulting from Trump's recent social media post concerning Iraq and the Kurds.",
+        "The analysts emphasized Trump's apparent misunderstanding of the region and argued that effective diplomacy requires more than social media messaging."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "The Trio Discovers the Incredible World of the Austin Young Republicans",
-      "url": "https://www.thebulwark.com/p/the-trio-discovers-the-incredible",
-      "published": "2026-12-01T01:20:10+00:00",
+      "title": "Tim and Sarah Invade JVL’s Personal Space",
+      "url": "https://www.thebulwark.com/p/tim-and-sarah-invade-jvls-personal",
+      "published": "2026-12-02T00:34:51+00:00",
       "bullets": [
-        "Tim Miller, Will Sommer, and Sam Stein investigated the Austin Young Republicans, highlighting bizarre power struggles and a personality cult surrounding the chairman.",
-        "The investigation covered eccentric campaign tactics, internal political purges, and a Trump shrine within the organization.",
-        "The podcast discussion also touched on MAGA targeting the Macy's Thanksgiving Day Parade in a culture war and Tim Miller's defiance against critics."
+        "The Bulwark is offering a free 2026 holiday ornament to new annual Bulwark+ subscribers.",
+        "The podcast hosts discussed political developments including MAGA figures, Senate leadership, and 2028 presidential primary mapping.",
+        "The episode also covered demographic trends, population shrinkage, and various regional political shifts."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "Caviar, Camels, and Doha Nights: MAGA Influencers Feud Over Grand Prix Trip",
-      "url": "https://www.thebulwark.com/p/caviar-camels-and-doha-nights-maga-influencers-feud-grand-prix-qatar",
-      "published": "2026-12-01T01:01:46+00:00",
+      "title": "JD Vance Wants to Rewrite the Last Two Years",
+      "url": "https://www.thebulwark.com/p/jd-vance-wants-to-rewrite-the-last",
+      "published": "2026-12-02T00:23:35+00:00",
       "bullets": [
-        "Pro-Trump influencers Emily Wilson and Raquel Debono faced scrutiny over their luxury trip to the Qatar Grand Prix, which included first-class travel and backstage access.",
-        "Critics, including right-wing activist Laura Loomer, questioned how the influencers funded the expensive trip and suggested potential Qatari government influence.",
-        "The situation sparked a public feud within MAGA media regarding foreign influence and undisclosed sponsorships."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "David Frum: Trump’s Midterm Collapse is a Catastrophe for the GOP",
-      "url": "https://www.thebulwark.com/p/david-frum-trumps-midterm-collapse",
-      "published": "2026-11-30T23:56:01+00:00",
-      "bullets": [
-        "David Frum and George Conway discuss how the midterms could cost Republicans a generation of political power.",
-        "Trump's would-be successors are beginning to distance themselves from him following the electoral collapse.",
-        "The conversation also examines Trump's pursuit of personal power at the expense of American institutions."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "Bill Kristol: What Is Vance Up To?",
-      "url": "https://www.thebulwark.com/p/bill-kristol-what-is-vance-up-to",
-      "published": "2026-11-30T20:00:31+00:00",
-      "bullets": [
-        "Vice President Vance made an unannounced trip to Palm Beach for a round of golf with Donald Trump.",
-        "The meeting sparked speculation from commentators Bill Kristol and Tim Miller regarding its political significance.",
-        "The discussion also covered various current political topics including foreign policy, immigration, and congressional developments."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "The Bush Line. And the *Other* Bush Line.",
-      "url": "https://www.thebulwark.com/p/the-bush-line-and-the-other-bush",
-      "published": "2026-11-30T17:32:09+00:00",
-      "bullets": [
-        "Democrats must continue making Donald Trump toxic to voters so that the 2028 Republican nomination remains unappealing.",
-        "The author outlines a three-part roadmap analyzing the political future, potential costs of passing TrumpCare, and prospects for 2029.",
-        "The historical significance of the Bush Line remains ambiguous when examining past political trajectories."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "MAGA Mondays: A MAGA Congressman Has Spent Days Trying to Get Tim Miller Fired",
-      "url": "https://www.thebulwark.com/p/maga-mondays-a-maga-congressman-has",
-      "published": "2026-11-30T16:19:34+00:00",
-      "bullets": [
-        "Newly elected Congressman Anthony Constantino launched a campaign demanding Tim Miller be fired over a joke about gay men, while threatening The Bulwark.",
-        "Laura Loomer confronted conservative influencers regarding a lavish trip they took to Qatar.",
-        "Nick Fuentes is preparing to revive his far-right conference, and Warner Bros. is cracking down on AI-generated content depicting Draco Malfoy."
+        "JD Vance attempted to distance himself from the Trump administration following the midterms by blaming congressional Republicans for healthcare failures during a speech in Alabama.",
+        "During the same speech, Vance advocated for a compassionate vision of Christianity and criticized liberal artificial intelligence.",
+        "Vance's sudden focus on working Americans and vulnerable populations contradicts his actual two-year record in the administration."
       ]
     },
     {
       "source": "Slow Boring",
-      "title": "Supply is the long game. What about affordability today?",
-      "url": "https://www.slowboring.com/p/supply-is-the-long-game-what-about",
-      "published": "2026-11-30T23:01:12+00:00",
+      "title": "How to pay for Medicare for All",
+      "url": "https://www.slowboring.com/p/medicare-for-all",
+      "published": "2026-12-02T11:02:21+00:00",
       "bullets": [
-        "The federal government is reducing the frequency of fair housing enforcement through HUD.",
-        "Housing and Urban Development policies are simultaneously being tightened in other unspecified areas."
+        "Financing a single-payer healthcare system like Medicare for All requires examining how to shift existing private health spending onto the federal books.",
+        "Assuming national health expenditures remain unchanged in the first year, the system could theoretically be funded using a 10 percent value-added tax and a 13 percent payroll tax.",
+        "Long-term tax adjustments under a single-payer system would depend entirely on whether future spending limits grow faster or slower than the gross domestic product."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "Trump's Billionaire Allies Under Fire as National Security Scandals Explode",
-      "url": "https://www.profgmedia.com/p/trumps-billionaire-allies-under-fire",
-      "published": "2026-11-30T23:23:07+00:00",
+      "title": "Trump's Texas MAGA Stronghold CRUMBLES After Blue Tsunami — with Rep.-elect Bobby Pulido",
+      "url": "https://www.profgmedia.com/p/trumps-texas-maga-stronghold-crumbles",
+      "published": "2026-12-02T00:22:29+00:00",
       "bullets": [
-        "Nvidia CEO Jensen Huang faces a closed-door congressional hearing amid escalating national security scandals.",
-        "New data indicates that nearly two million children have lost food stamps following historic Republican benefit cuts.",
-        "A crypto venture tied to the Trump family is experiencing a major meltdown drawing comparisons to FTX."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "REPLAY: NVIDIA CEO FACES CONGRESS as Trump's Billionaire Allies Put NATIONAL SECURITY at Risk",
-      "url": "https://www.profgmedia.com/p/replay-nvidia-ceo-faces-congress",
-      "published": "2026-11-30T17:39:06+00:00",
-      "bullets": [
-        "Nvidia CEO Jensen Huang faces a closed-door congressional hearing amid escalating national security scrutiny.",
-        "Elon Musk's Starlink network has sparked a new controversy regarding United States reliance on billionaires for defense.",
-        "Recent data indicates that nearly two million children have lost food stamps following historic Republican benefit cuts."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "Is Big Tech Still a Buy? & How GLP-1s Are Moving the Economy",
-      "url": "https://www.profgmedia.com/p/is-big-tech-still-a-buy-and-how-glp",
-      "published": "2026-11-30T17:11:53+00:00",
-      "bullets": [
-        "Scott Galloway answers listener questions regarding Amazon's chip strategy, asset concentration, and GLP-1 economic impacts.",
-        "The episode features discussions on political advisors and personal reflections on past decisions.",
-        "Listeners are invited to submit future questions through email, Reddit, or a newly launched hotline."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "Trump voters are much more concerned about corruption than he is. Now Democrats can do something about it.",
-      "url": "https://www.profgmedia.com/p/trump-voters-are-much-more-concerned",
-      "published": "2026-11-30T17:07:41+00:00",
-      "bullets": [
-        "Midterm election results reflected a strong public backlash against the Trump administration's corruption and incompetence.",
-        "Polling data indicates that an overwhelming majority of voters considered government corruption a crucial or major factor in their voting decisions.",
-        "Despite public concern over ongoing administration scandals and conflicts of interest, President Trump continues to dismiss the issue."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "What Could Fix a Divided America?",
-      "url": "https://www.profgmedia.com/p/what-could-fix-a-divided-america",
-      "published": "2026-11-30T15:13:44+00:00",
-      "bullets": [
-        "Scott Galloway interviews Admiral Lisa Franchetti and Admiral James Stavridis to discuss national service as a tool to unite a divided America.",
-        "The conversation explores military recruitment standards, the integration of women onto combat ships, and the impact of AI and drones on modern warfare.",
-        "The discussion also highlights the various opportunities for Americans to serve their country outside of traditional armed forces."
+        "Tejano music superstar Bobby Pulido achieved a major political upset by defeating Republican incumbent Monica De La Cruz by 25 points in a district Donald Trump previously won by 18 points.",
+        "The 43-point swing represents one of the most significant midterm shifts in Texas, defying newly redrawn maps intended to protect Republican seats.",
+        "Congressman-elect Pulido discussed his stunning victory, shifting Latino voter dynamics, and current political events with Scott Galloway and Jessica Tarlov."
       ]
     },
     {
       "source": "John Ellis",
-      "title": "When the Music Stops.",
-      "url": "https://substack.news-items.com/p/when-the-music-stops",
-      "published": "2026-11-30T16:57:24+00:00",
+      "title": "Increased Visibility.",
+      "url": "https://substack.news-items.com/p/increased-visibility",
+      "published": "2026-12-02T11:04:28+00:00",
       "bullets": [
-        "Nvidia has heavily relied on circular financing by providing loans and equity stakes to customers, increasing vendor financing by 1,600 percent to nearly $700 billion over three years.",
-        "This interconnected financing model creates systemic fragility, making it difficult to separate real demand from speculative growth as the AI trade faces mounting pressure.",
-        "OpenAI is struggling to meet its fundraising goals and face declining market valuations, which threatens to trigger cascading financial impacts for major backers like Nvidia and Microsoft."
+        "Google DeepMind has developed an open-source biological model called CellGemma that identified drugs capable of making previously resistant cancer cells vulnerable to CAR T therapy.",
+        "OpenAI's frontier model solved a complex cyber-challenge set by the UK's AI Security Institute in just over five hours using novel hacking tactics.",
+        "The AI Futures Project responded to Anthropic CEO Dario Amodei's essay on pacing, arguing that international coordination and extended pauses are necessary to manage superintelligent AI risks."
+      ]
+    },
+    {
+      "source": "ProPublica",
+      "title": "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.",
+      "url": "https://www.propublica.org/article/private-schools-vouchers-takeaways",
+      "published": "2026-12-02T11:00:00+00:00",
+      "bullets": [
+        "About 30 states now have programs allowing families to use public money for private school tuition, driving an increase of at least 1,500 private schools over the past five years.",
+        "Many states maintain minimal oversight regarding the curricula, teacher qualifications, and operations of these publicly funded private schools.",
+        "Reporters easily established their own private schools in unusual locations with little to no regulatory hurdles or background checks."
+      ]
+    },
+    {
+      "source": "ProPublica",
+      "title": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
+      "url": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
+      "published": "2026-12-02T00:20:00+00:00",
+      "bullets": [
+        "More than 20 Senate Democrats sent a letter demanding that the Education Department's inspector general investigate a steep decline in civil rights investigations regarding campus sexual assault.",
+        "The senators argue that staffing cuts, layoffs, and the closure of seven regional offices under Education Secretary Linda McMahon have prevented the Office for Civil Rights from holding institutions accountable.",
+        "The Education Department defended its actions, stating it is committed to protecting students and accusing the prior administration of abusing its authority."
       ]
     },
     {
       "source": "SCOTUSblog",
-      "title": "Justices appear likely to find that termination of asylum blocks green card access",
-      "url": "https://www.scotusblog.com/2026/11/justices-appear-likely-to-find-that-termination-of-asylum-blocks-green-card-access/",
-      "published": "2026-11-30T23:20:42+00:00",
+      "title": "Justices send mixed signals about how to decide case on Alaska’s seizure of plane for carrying beer",
+      "url": "https://www.scotusblog.com/2026/12/justices-send-mixed-signals-on-how-to-decide-case-on-alaskas-seizure-of-plane-for-carrying-beer/",
+      "published": "2026-12-01T22:39:35+00:00",
       "bullets": [
-        "The Supreme Court heard oral arguments in Wassily v. Blanche to decide whether noncitizens whose asylum protections have been terminated remain eligible for lawful permanent residence.",
-        "A majority of the justices appeared inclined to rule that individuals with terminated asylum protections cannot obtain green cards.",
-        "The core legal dispute centers on whether the statutory phrase 'any alien granted asylum' refers to a past event or a noncitizen's present legal status."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "The major questions doctrine’s mistaken premise",
-      "url": "https://www.scotusblog.com/2026/11/the-major-questions-doctrines-mistaken-premise/",
-      "published": "2026-11-30T15:00:00+00:00",
-      "bullets": [
-        "The Supreme Court clarified in Mullin v. Friends of the Ruidosa Church that the major questions doctrine is a statutory canon of construction rather than a constitutional claim.",
-        "The ruling reinforces the distinction between the major questions doctrine, which interprets statutory delegations of authority, and the nondelegation doctrine, which governs constitutional limits on such delegations.",
-        "Lower courts lack jurisdiction to hear major-questions arguments when the governing statute limits claims strictly to violations of the U.S. Constitution."
+        "The Supreme Court heard oral arguments on Tuesday regarding an Alaskan bush pilot's challenge to the state's forfeiture of his airplane after he was convicted of transporting beer to an alcohol-prohibited village.",
+        "The pilot argues that seizing his plane violates the Eighth Amendment's Excessive Fines Clause because the forfeiture is grossly disproportional to the gravity of his offense.",
+        "During the arguments, the justices appeared divided and unclear on whether they would rule in the pilot's favor or even reach the merits of the case."
       ]
     },
     {
       "source": "Onest Network",
-      "title": "Kyiv talks security guarantees as the U.S. winds down its Ukraine support command",
-      "url": "https://www.onestnetwork.com/kyiv-talks-security-guarantees-as-the-u-s-winds-down-its-ukraine-support-command/",
-      "published": "2026-12-01T02:30:58+00:00",
+      "title": "Russia, Azerbaijan and the U.S.-Iran War",
+      "url": "https://www.onestnetwork.com/russia-azerbaijan-and-the-u-s-iran-war/",
+      "published": "2026-12-02T02:27:48+00:00",
       "bullets": [
-        "Ukraine is actively negotiating post-war security guarantees and reconstruction plans with U.S. and European officials.",
-        "President Volodymyr Zelenskyy urged faster deliveries of Patriot and NASAMS missiles to counter anticipated Russian strikes.",
-        "The U.S. Army is preparing to formally disestablish Security Assistance Group-Ukraine in Germany as part of a reorganization."
+        "Azerbaijani President Ilham Aliyev signed a strategic partnership charter at the White House and rejected foreign interference in Iran's government during an exchange with President Donald Trump.",
+        "President Trump stated the U.S. is no longer seeking an agreement with Iran and will maintain a naval blockade, while regional reporting indicated Israel held back from a planned strike due to a lack of U.S. support.",
+        "A massive wave of Russian missile and drone strikes across Ukraine killed at least six people, injured dozens, and damaged residential areas and educational infrastructure."
       ]
     },
     {
-      "source": "Tim Miller - The Bulwark",
-      "title": "Jared Kushner’s Repulsive Interview Sent Bill Kristol Over the Edge",
+      "source": "Paul Krugman",
+      "title": "Corruption Most Foul",
       "url": "",
-      "published": "2026-11-30T23:05:07+00:00",
+      "published": "2026-12-02T11:30:53+00:00",
       "bullets": [
-        "Tim Miller and Bill Kristol discuss Jared Kushner echoing Vladimir Putin's talking points during a recent interview.",
-        "The vice president made an unannounced trip to Palm Beach on Sunday for a round of golf with Donald Trump.",
-        "The episode also covers the administration celebrating the destruction of USAID, divisions on the right regarding China, and other political developments."
+        "Paul Krugman argues that political corruption under Donald Trump far exceeds historical scandals in financial scale.",
+        "The article highlights recent reports involving Nvidia, Binance, and Trump's cryptocurrency ventures as interconnected examples of spreading corruption.",
+        "Krugman notes that widespread corruption favors criminal enterprises and entities capable of funneling illicit money, while ordinary citizens and regulated corporations are excluded."
       ]
     },
     {
-      "source": "Galen Druke",
-      "title": "Why The EU’s Last Major Left-Wing Government Fell",
+      "source": "Liz Dye from Public Notice",
+      "title": "Trump’s crypto side hustles go bust",
       "url": "",
-      "published": "2026-11-30T23:01:24+00:00",
+      "published": "2026-12-02T11:17:27+00:00",
       "bullets": [
-        "Spain's right-wing parties won a parliamentary majority, ending eight years of government under Socialist Prime Minister Pedro Sánchez.",
-        "The center-right Partido Popular and the far-right Vox secured enough seats to form a coalition government, marking the far-right's first return to power since Franco's dictatorship.",
-        "Key issues driving the election included housing, the cost of living, immigration, and corruption."
+        "World Liberty Financial, a crypto venture co-owned by Donald Trump and his sons, sold off assets to prevent the total devaluation of its token.",
+        "Trump Media scrambled to pay off $883.5 million in convertible notes by borrowing $450 million against its bitcoin holdings.",
+        "Various Trump-affiliated crypto products, including the $TRUMP meme coin and WLFI governance tokens, have suffered drastic drops in value."
       ]
     },
     {
-      "source": "Heather Cox Richardson from Letters from an American",
-      "title": "Bill Moyers",
+      "source": "Open Letters, from Anne Applebaum",
+      "title": "Anne Applebaum: Democracy’s Year in Review",
       "url": "",
-      "published": "2026-11-30T21:49:51+00:00",
+      "published": "2026-12-02T10:02:11+00:00",
       "bullets": [
-        "The publication features an audio and text format focusing on Bill Moyers.",
-        "Readers are directed to external platforms such as Apple Podcasts and Spotify to listen to the recording.",
-        "Subscription and support details are provided for the Letters from an American newsletter."
+        "Anne Applebaum and Scott Galloway hosted a live video event titled Democracy's Year in Review.",
+        "A recording of the live session has been made available for viewers through the Substack app."
       ]
     },
     {
       "source": "Robert Reich",
-      "title": "“Wealth and Poverty” Class 11: Why we have the most expensive and least effective healthcare system in the world",
-      "url": "",
-      "published": "2026-11-30T22:01:27+00:00",
+      "title": "Office Hours: Who Should Democrats Impeach?",
+      "url": "https://robertreich.substack.com/p/office-hours-whom-should-democrats&coupon=d77dee36",
+      "published": "2026-12-02T09:02:07+00:00",
       "bullets": [
-        "Robert Reich explores health inequality in America and examines why the U.S. healthcare system is the most expensive and least effective in the world.",
-        "The lesson investigates how income, wealth, power, and race relate to health outcomes and resource allocation.",
-        "Class materials address whether to transition to a single-payer healthcare system and how lower-income families can achieve better health."
+        "Democrats are set to take control of Congress, raising questions about whether they should pursue impeachment.",
+        "Proponents argue that impeachment is necessary to restore government accountability and address corruption by Trump and Cabinet members.",
+        "The article explores potential impeachment targets, including Donald Trump, Pete Hegseth, RFK Jr., Todd Blanche, and Howard Lutnick."
       ]
     },
     {
-      "source": "Jacob Morgan",
-      "title": "Weekly Briefing: 42.5% of Recent College Grads Are Underemployed, Banks Rethink AI Debt, and AI Startups Replace M…",
+      "source": "Klement on Investing",
+      "title": "Useless in practice, but absolutely fascinating",
       "url": "",
-      "published": "2026-11-30T19:10:58+00:00",
+      "published": "2026-12-02T07:00:50+00:00",
       "bullets": [
-        "Federal Reserve data reveals that 42.5 percent of recent college graduates were underemployed in the third quarter of 2026, marking the highest rate since 2020.",
-        "Enterprise adoption of AI has largely resulted in reduced hiring rather than direct layoffs, making the impact on the labor market less visible in headline data.",
-        "Banks have begun offloading data center loans while AI startups increasingly replace traditional management layers with autonomous agents."
+        "A recent Bank for International Settlements survey analyzed 568 global currencies issued between 1850 and 2026, finding that only 163 remain in circulation.",
+        "Major spikes in currency creation historically followed wars, the fall of the Soviet Union, and waves of decolonization in the 1960s.",
+        "The mass disappearance of currencies in the early 2000s was primarily driven by European nations adopting the euro."
       ]
     },
     {
-      "source": "The Bulwark",
-      "title": "💬 New thread from Joe Perticone",
+      "source": "Tim Miller - The Bulwark",
+      "title": "What the Hell Happened to Don Jr.’s Face? (w/ Sam Stein & Chuck Klosterman)",
       "url": "",
-      "published": "2026-11-30T19:03:06+00:00",
+      "published": "2026-12-02T04:30:40+00:00",
       "bullets": [
-        "Senators are scheduled to vote by secret ballot on whether Chuck Schumer or Chris Van Hollen will be the next Senate majority leader.",
-        "Congress faces an upcoming government shutdown alongside unfinished legislative items including the farm bill and the NDAA.",
-        "Joe Perticone hosted a live chat session to discuss these congressional developments with Bulwark subscribers."
+        "Republicans currently in power are actively working to protect Jensen Huang and Trump administration members who colluded with him.",
+        "Guests Sam Stein and Chuck Klosterman join host Tim Miller to discuss Cabinet rankings, cultural shifts, and alternative music history.",
+        "The episode features discussions on public figures including Don Jr. and Elon Musk, alongside cultural and sports commentary."
       ]
     },
     {
-      "source": "Gabe Fleisher",
-      "title": "Americans Don’t Like Being Told What to Think",
+      "source": "Catherine Rampell - The Bulwark",
+      "title": "Vivian Tu Exposes the Financial Insanity Behind Influencer Culture (Plus: Ed Gresser)",
       "url": "",
-      "published": "2026-11-30T16:18:17+00:00",
+      "published": "2026-12-02T00:02:57+00:00",
       "bullets": [
-        "Donald Trump signed an executive order requiring the executive branch to use the term \"super intelligence\" instead of artificial intelligence, and threatened to have the SEC make the term mandatory for companies.",
-        "Legal precedents such as Central Hudson and National Association of Manufacturers v. SEC make it difficult for the federal government to legally compel corporate speech or mandate specific terminology.",
-        "Beyond legal hurdles involving the First Amendment, forcing people or companies to change ingrained linguistic habits presents a major practical challenge."
-      ]
-    },
-    {
-      "source": "Louie from Towards AI",
-      "title": "Cyber Monday: Agent Engineering stays 40% off all week",
-      "url": "",
-      "published": "2026-11-30T15:03:38+00:00",
-      "bullets": [
-        "The Agent Engineering course is available at a 40 percent discount for the entire week of Cyber Monday.",
-        "The discounted course is priced at $299.40 and includes 37 lessons, lifetime access, and a 30-day money-back guarantee.",
-        "Additional discounts apply to the one-year mentorship package and monthly mentorship options using the provided checkout code."
-      ]
-    },
-    {
-      "source": "Bill Kristol & Andrew Egger - The Bulwark",
-      "title": "Trump’s Aides Lie. He Just Brags.",
-      "url": "",
-      "published": "2026-11-30T14:26:50+00:00",
-      "bullets": [
-        "National Economic Council Director Kevin Hassett claimed on television that Donald Trump's pressure on Nvidia's board to rehire its CEO was merely a private-sector decision.",
-        "Trump publicly contradicted his own aide by bragging on CNBC that he spoke directly to Nvidia's board and personally forced the CEO's reinstatement."
+        "Catherine Rampell interviews Vivian Tu about the difficulties of building wealth and the ways social media negatively impacts spending habits.",
+        "The discussion examines the underlying financial realities associated with the tradwife lifestyle trend.",
+        "Former trade official Ed Gresser discusses the shortcomings of Trump's tariffs and potential congressional oversight."
       ]
     }
   ],
-  "articles_processed": 26,
-  "articles_attempted": 27,
+  "articles_processed": 17,
+  "articles_attempted": 21,
   "publications": [
-    "SCOTUSblog",
-    "John Ellis",
-    "Bill Kristol & Andrew Egger - The Bulwark",
-    "Robert Reich",
-    "The Bulwark",
-    "Tim Miller - The Bulwark",
-    "Galen Druke",
-    "Onest Network",
-    "Louie from Towards AI",
     "Slow Boring",
-    "Heather Cox Richardson from Letters from an American",
-    "Jacob Morgan",
-    "Gabe Fleisher",
-    "Scott Galloway"
+    "Catherine Rampell - The Bulwark",
+    "The Bulwark",
+    "Liz Dye from Public Notice",
+    "Robert Reich",
+    "SCOTUSblog",
+    "Open Letters, from Anne Applebaum",
+    "Scott Galloway",
+    "Tim Miller - The Bulwark",
+    "Paul Krugman",
+    "Klement on Investing",
+    "Onest Network",
+    "ProPublica",
+    "John Ellis"
   ],
-  "generated_at": "2026-12-01T03:35:15.645854+00:00",
+  "generated_at": "2026-12-02T11:36:28.377455+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-01-0335.json"
+  "archive_filename": "2026-12-02-1136.json"
 }
