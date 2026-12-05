@@ -1,397 +1,189 @@
 {
-  "date": "2026-12-04",
-  "narrative_summary": "Recent political developments and institutional inquiries highlight mounting concerns over corporate accountability, national security risks, and executive overreach. Scrutiny surrounds high-profile technology figures, such as Nvidia CEO Jensen Huang, whose ties to foreign intelligence assets and illicit technology diversions face congressional investigation amidst accusations of political shielding. Concurrently, the Supreme Court is poised to rule on critical legal battles involving immigration enforcement, voting rights, and semiautomatic rifle bans, testing the boundaries of federal and state authority. Internationally, compounding geopolitical frictions—including Iranian disruptions in the Strait of Hormuz, Russian aggression, and shifting Arctic defense strategies—further challenge traditional Western alliances and global stability. Against this backdrop of institutional stress, economic shifts and debates over wealth concentration, such as Warren Buffett's philanthropic model, underscore a broader reckoning with the future of governance and societal equity.",
+  "date": "2026-12-05",
+  "narrative_summary": "Today's reports reveal a pervasive institutional strain as political realignments and executive actions collide with foundational democratic norms. The incoming administration's aggressive immigration crackdowns and controversial appointments are already driving economic consequences, notably the labor shortage dubbed the Trump Stall, while fueling renewed debates over executive overreach and potential impeachment. Simultaneously, shifting voter demographics—exemplified by volatile Hispanic support and conservative legal reckoning—highlight deep fractures in traditional party coalitions. Across civil society, tensions manifest as accountability gaps in taxpayer-funded private school vouchers, ongoing battles over healthcare access, and broader ideological clashes between elite tech hierarchies and democratic equality.",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "Guy Cecil: Rejecting a Theology of Hate",
-      "url": "https://www.thebulwark.com/p/guy-cecil-rejecting-a-theology-of",
-      "published": "2026-12-04T20:10:23+00:00",
+      "title": "Trump Found the Perfect Press Secretary: A Man With Nothing Left to Lose",
+      "url": "https://www.thebulwark.com/p/trump-found-the-perfect-press-secretary",
+      "published": "2026-12-05T19:40:45+00:00",
       "bullets": [
-        "Democratic candidates who centered their faith successfully deflected Republican attacks and appealed to culturally conservative voters.",
-        "Strategic communication rooted in values offers an alternative to the political rhetoric of MAGA leaders.",
-        "Elon Musk and Donald Trump's super PAC wasted nearly a billion dollars during the midterm elections."
+        "Tim Miller discusses Donald Trump's appointment of Mike Waltz as his new press secretary.",
+        "The episode covers the fallout from an American fighter jet crashing near the Strait of Hormuz.",
+        "The discussion addresses the double standard surrounding John Bolton's prison sentence."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "BREAKING: US Economy Unexpectedly Loses Jobs",
-      "url": "https://www.thebulwark.com/p/breaking-us-economy-unexpectedly",
-      "published": "2026-12-04T18:56:42+00:00",
+      "title": "Can Texas Close Dilley? Was Trump Worth It for the Federalist Society?",
+      "url": "https://www.thebulwark.com/p/can-texas-close-dilley-was-trump",
+      "published": "2026-12-05T19:02:05+00:00",
       "bullets": [
-        "Catherine Rampell and JVL hosted a live discussion covering major political, financial, and economic stories of the week.",
-        "The broadcast touched upon recent economic developments, including an unexpected job loss in the US economy.",
-        "Viewers were directed to further commentary and newsletters from the respective hosts."
+        "Incoming Texas Governor Gina Hinojosa explores methods to close the Dilley detention center and dismantle state immigration crackdowns.",
+        "Joshua Tait examines the long-term cost for the conservative legal movement in defending Donald Trump over the past decade.",
+        "The Bulwark highlights upcoming discussions on the Trump administration's response to security vulnerabilities involving Jensen Huang."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "If Only the Tsar Knew",
-      "url": "https://www.thebulwark.com/p/good-president-bad-oligarch-trump-jensen-huang-nvidia",
-      "published": "2026-12-04T18:35:14+00:00",
+      "title": "How Republicans Blew Their Breakthrough With Latino Voters (with Stephanie Valencia)",
+      "url": "https://www.thebulwark.com/p/how-republicans-blew-their-breakthrough",
+      "published": "2026-12-05T11:00:33+00:00",
       "bullets": [
-        "Congressional Republicans are criticizing Nvidia and Jensen Huang for alleged illicit technology diversions while deliberately omitting Donald Trump's involvement.",
-        "This political maneuver mirrors the historic Russian notion of blaming a leader's subordinates while absolving the maximum leader of responsibility.",
-        "Republicans are attempting to signal disapproval of the administration's actions to voters without holding Trump accountable for them."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "Can Gina Hinojosa Dismantle What Greg Abbott Built?",
-      "url": "https://www.thebulwark.com/p/can-gina-hinojosa-dismantle-what-greg-abbott-built-texas-immigration",
-      "published": "2026-12-04T15:45:34+00:00",
-      "bullets": [
-        "Outgoing Republican Governor Greg Abbott dramatically expanded executive power in Texas through continuous emergency declarations, utilizing the Texas Disaster Act to launch Operation Lone Star and spearhead aggressive state-level immigration enforcement.",
-        "Incoming Democratic Governor Gina Hinojosa has an opportunity to leverage those same expanded executive powers to dismantle Abbott's border enforcement policies and investigate potential Republican corruption.",
-        "While Hinojosa has pledged to review the legality of Operation Lone Star, she positions herself moderately on immigration to reflect Texas voter preferences."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "The Babe Ruth of Shitshows",
-      "url": "https://www.thebulwark.com/p/huang-will-fall-so-will-trump-jobs-report-numbers-economy-michgan-slotkin-stephens-sayed-rubio-arch",
-      "published": "2026-12-04T14:21:30+00:00",
-      "bullets": [
-        "President Donald Trump initially defended Nvidia CEO Jensen Huang during a Senate hearing but later distanced himself by telling the New York Times that Republicans should pursue whatever investigations they see fit.",
-        "Trump claimed to know very little about intelligence findings regarding Huang despite previously having been briefed on national security concerns involving connections to Chinese intelligence.",
-        "The labor market lost 6,000 jobs in November with previous months revised downward, while the overall unemployment rate ticked down to 4 percent."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "‘Gods Don’t Give Gifts’: An All-New, All-AI Movie",
-      "url": "https://www.thebulwark.com/p/gods-dont-give-gifts-an-all-new-all",
-      "published": "2026-12-04T10:02:20+00:00",
-      "bullets": [
-        "The all-AI feature film Gods Don't Give Gifts was produced using entirely prompt-based tools.",
-        "The Academy deemed the film ineligible for consideration in the Best Animated Feature Oscar category.",
-        "The movie is holding a qualifying theatrical run in Los Angeles before a planned wider release in January."
+        "Hispanic voters demonstrated significant swing tendencies by supporting Donald Trump in 2024 before shifting back toward Democrats in 2026.",
+        "Stephanie Valencia of Equis Research joined the podcast to discuss why many Hispanic voters lost trust in the Republican Party.",
+        "The episode features insights from Equis Research's ethnographic study and feedback from Hispanic voters who changed their party support."
       ]
     },
     {
       "source": "Slow Boring",
-      "title": "The liberal order’s banal failures",
-      "url": "https://www.slowboring.com/p/the-liberal-orders-banal-failures",
-      "published": "2026-12-04T11:02:04+00:00",
+      "title": "If Wisconsin’s blue trifecta can’t expand Medicaid, who can?",
+      "url": "https://www.slowboring.com/p/if-wisconsins-blue-trifecta-cant",
+      "published": "2026-12-05T14:02:09+00:00",
       "bullets": [
-        "Ryan Avent categorizes liberals into classical, values, and structural groupings based on their views on state neutrality and core commitments.",
-        "The author argues that while liberal politics should remain relatively thin, individuals should personally stand for substantive values and cosmopolitan principles.",
-        "Center-left individuals often commit a double error by supporting politically lax immigration policies while failing to personally fund charitable causes for foreigners."
+        "Wisconsin Governor Tony Evers has consistently pursued Medicaid expansion under the Affordable Care Act throughout his tenure.",
+        "Despite Democratic leadership efforts, political obstacles have continually blocked the state from expanding the program."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "Nationalize SpaceX",
-      "url": "https://www.profgmedia.com/p/nationalize-spacex",
-      "published": "2026-12-04T18:38:46+00:00",
+      "title": "How The Stock Market Survived The AI Meltdown",
+      "url": "https://www.profgmedia.com/p/how-the-stock-market-survived-the",
+      "published": "2026-12-05T12:02:24+00:00",
       "bullets": [
-        "Tech founders like Elon Musk wield unprecedented control over critical military infrastructure, such as Starlink satellites, without public accountability.",
-        "Instances where private satellite access was restricted during military operations demonstrate the national security risks of ceding war powers to private individuals.",
-        "The U.S. government should consider nationalizing SpaceX or taking direct ownership stakes to reclaim power over vital defense capabilities."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "The Week: Jensen’s Return, Why Investors Might Reconsider the U.S., and What Voters Want",
-      "url": "https://www.profgmedia.com/p/the-week-jensens-return-why-investors",
-      "published": "2026-12-04T17:02:22+00:00",
-      "bullets": [
-        "Jensen Huang's return highlights questions regarding accountability and who remains above investigation.",
-        "The erosion of American institutions causes investors to reconsider the traditional premium placed on U.S. stocks.",
-        "Adam Grant discusses strategies for teams to maintain alignment without requiring total agreement."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "Paul Kedrosky: The AI Boom Isn’t Over Quite Yet",
-      "url": "https://www.profgmedia.com/p/paul-kedrosky-the-ai-boom-isnt-over",
-      "published": "2026-12-04T11:07:00+00:00",
-      "bullets": [
-        "Ed Elson and Paul Kedrosky discuss Jensen Huang's reinstatement and the circumstances surrounding Nvidia's stock performance.",
-        "The conversation covers the evolution of the AI trade, a potential SpaceX-Tesla merger, and market outlooks for 2027.",
-        "Paul Kedrosky shares insights on market misconceptions and his areas of optimism heading into the new year."
-      ]
-    },
-    {
-      "source": "John Ellis",
-      "title": "A Foreign Affair.",
-      "url": "https://substack.news-items.com/p/a-foreign-affair",
-      "published": "2026-12-04T11:33:09+00:00",
-      "bullets": [
-        "Nvidia CEO Jensen Huang revealed during a hearing that his affair with a former Megaspeed executive, whom U.S. officials suspect is a Chinese intelligence asset, continued into 2026 despite multiple red flags and investigations.",
-        "The affair persisted even after the executive's passport was seized, her company was placed on Nvidia's no-sell list, and Huang was informed of a Commerce Department probe into Megaspeed.",
-        "Simultaneously, Chinese state-sponsored hackers are aggressively deploying autonomous AI tools and pre-positioning themselves within U.S. critical infrastructure to enable potential destructive attacks."
+        "Ed Elson examines the stock market's surprising resilience during the AI selloff in an episode of the Simply Put newsletter.",
+        "Prof G+ subscribers receive unlimited, ad-free access to full video versions and exclusive content on Substack."
       ]
     },
     {
       "source": "ProPublica",
-      "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
-      "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
-      "published": "2026-12-04T11:00:00+00:00",
+      "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+      "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
+      "published": "2026-12-05T10:00:00+00:00",
       "bullets": [
-        "The Commerce Department awarded $35 million in CHIPS Act funds to rare earth magnet startup Vulcan Elements despite the company missing a required $50 million equipment spending milestone.",
-        "Vulcan Elements received a waiver allowing it to obtain the full payout, which officials noted is an unprecedented deviation from standard agency practices.",
-        "The company has previously drawn congressional scrutiny and Pentagon intervention following investments from a venture capital firm linked to Donald Trump Jr."
-      ]
-    },
-    {
-      "source": "ProPublica",
-      "title": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won’t Anyone Clean It Up?",
-      "url": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
-      "published": "2026-12-04T10:00:00+00:00",
-      "bullets": [
-        "A massive 30-foot illegal trash pile known as Adobe Mountain has accumulated across four acres in the Mojave Desert outside Los Angeles.",
-        "Waste companies use remote desert parcels for illegal dumping to bypass expensive and labor-intensive regulatory disposal requirements.",
-        "State and local enforcement of anti-dumping laws remains fragmented and under-resourced, leaving the massive site uncleaned and perpetrators unaccounted for."
+        "A Mississippi private school disenrolled a donor's son after the father raised concerns about athletic recruitment rules and shared a list of recruited players.",
+        "Private school enrollment contracts typically grant administrators sole discretion to expel or refuse students without notice, unlike public schools bound by constitutional rights.",
+        "Private schools face minimal oversight and retain broad disciplinary authority despite receiving billions in expanding taxpayer-funded voucher programs."
       ]
     },
     {
       "source": "SCOTUSblog",
-      "title": "Supreme Court denies Fort Hood shooter's request to put his execution on hold",
+      "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
       "url": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
-      "published": "2026-12-04T19:26:55+00:00",
+      "published": "2026-12-05T19:54:49+00:00",
       "bullets": [
-        "The Supreme Court denied Nidal Hasan's request to put his upcoming execution on hold.",
-        "Hasan, sentenced to death for the 2009 Fort Hood mass shooting, had sought a stay to pursue post-conviction relief with legal representation.",
-        "The U.S. Court of Appeals for the 10th Circuit previously lifted a lower court's stay of execution, allowing the sentence to proceed."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "Justices to hear challenge to Trump administration’s deportation of immigrants to third-party countries",
-      "url": "https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/",
-      "published": "2026-12-04T19:00:20+00:00",
-      "bullets": [
-        "The Supreme Court will hear oral argument in Department of Homeland Security v. D.V.D. regarding the federal government's practice of deporting immigrants to third-party countries not identified in their removal orders.",
-        "The legal challenge began after a federal district judge temporarily barred the administration from executing third-country removals without providing written notice, a meaningful opportunity to challenge the removal, and specific torture-screening procedures.",
-        "Following lower court rulings that ultimately struck down the policy, the Supreme Court granted the administration's request to pause the lower court's order while setting the case for oral argument."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "Justices to consider voting requirements in Arizona",
-      "url": "https://www.scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/",
-      "published": "2026-12-04T14:30:00+00:00",
-      "bullets": [
-        "The Supreme Court is set to review an Arizona law requiring documentary proof of citizenship for individuals using state forms to register for federal elections.",
-        "The justices will also examine whether Arizona can systematically purge voter rolls of alleged noncitizens within the 90-day window preceding a federal election.",
-        "Republicans and the federal government argue the stricter rules are necessary, while Democrats and voting rights groups contend they violate the National Voter Registration Act."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "The December sitting so far",
-      "url": "https://www.scotusblog.com/2026/12/the-december-sitting-so-far/",
-      "published": "2026-12-04T14:00:00+00:00",
-      "bullets": [
-        "The Supreme Court heard oral arguments this week in multiple cases, including disputes over semiautomatic rifle bans, the forfeiture of an airplane for transporting beer, and Title IX protections for school employees.",
-        "The justices held a private conference to discuss pending petitions and denied requests to block enforcement of Maine vaccine requirements and a scheduled execution in Florida.",
-        "Nidal Hasan filed a request with the Supreme Court to halt his scheduled execution, while the court prepared to hear further arguments regarding parental challenges to state laws on gender transition services for runaway teens."
-      ]
-    },
-    {
-      "source": "Onest Network",
-      "title": "Trump Wants Greenland. Russia Is Pressuring NATO's Northern Flank.",
-      "url": "https://www.onestnetwork.com/trump-wants-greenland-russia-is-pressuring-natos-northern-flank/",
-      "published": "2026-12-04T18:11:52+00:00",
-      "bullets": [
-        "Donald Trump insists the United States needs Greenland for national security while a draft Pentagon strategy shifts greater Arctic defense responsibilities onto NATO allies.",
-        "Russia is simultaneously strengthening its long-term presence on Norway's Svalbard archipelago and escalating accusations against European governments.",
-        "These developments force NATO to navigate simultaneous demands for U.S. strategic control, increased European military burden-sharing, and Russian territorial pressure."
-      ]
-    },
-    {
-      "source": "Citrini",
-      "title": "Cyber Shakedown",
-      "url": "",
-      "published": "2026-12-04T19:47:27+00:00",
-      "bullets": [
-        "Advances in artificial intelligence are accelerating the need to migrate legacy encryption systems to post-quantum cryptography.",
-        "Major tech companies and security providers are aggressively fast-tracking their post-quantum migration timelines amidst growing security concerns.",
-        "While cybersecurity marketing around these vulnerabilities often serves commercial interests, enterprises face mounting pressure to upgrade their hardware and software."
-      ]
-    },
-    {
-      "source": "Aaron Rupar and Paul Waldman from Public Notice",
-      "title": "The Omniscandal",
-      "url": "",
-      "published": "2026-12-04T19:29:37+00:00",
-      "bullets": [
-        "Aaron Rupar and Paul Waldman discussed Jensen Huang's Senate testimony and Republican questioning on a recent podcast episode.",
-        "The hosts also analyzed the increasing likelihood of Donald Trump facing impeachment and removal from office.",
-        "Additional topics covered included JD Vance's underwhelming soft campaign launch and a local lockdown in Minneapolis."
-      ]
-    },
-    {
-      "source": "Phillips P. OBrien from Phillips’s",
-      "title": "Live with Phillips P. OBrien: AMA",
-      "url": "",
-      "published": "2026-12-04T16:57:16+00:00",
-      "bullets": [
-        "Phillips P. OBrien published a recording of a live video featuring an AMA session.",
-        "The content is available for paid subscribers to watch via the Substack app or web browser."
-      ]
-    },
-    {
-      "source": "Mykola Bielieskov",
-      "title": "Operation “Whale” of Ukraine Air Assault Troops as another proof of headquarters work, officers leadership and tra…",
-      "url": "",
-      "published": "2026-12-04T16:27:01+00:00",
-      "bullets": [
-        "Operation Whale by Ukraine Air Assault Troops lasted about 10 months and resulted in the liberation of 37 settlements and 800 square kilometers of territory.",
-        "The operation utilized a combination of strike UAVs, air defense drones, and unmanned ground vehicles to methodically create conditions for tactical advances.",
-        "The success of the operation highlights that the quality of headquarters work, officer leadership, and training are decisive factors when opposing sides use similar technologies."
-      ]
-    },
-    {
-      "source": "AVDD",
-      "title": "AVDD Strait of Hormuz SITREP",
-      "url": "https://avddemocracy.substack.com/p/avdd-strait-of-hormuz-sitrep-5dc",
-      "published": "2026-12-04T16:09:10+00:00",
-      "bullets": [
-        "Heightened Iranian attacks in the Strait of Hormuz are disrupting oil shipments and reversing earlier traffic recovery.",
-        "Iran maintains that its seven core demands for reopening the strait are non-negotiable amid ongoing diplomatic deadlock.",
-        "Saudi authorities intercepted a Houthi cruise missile targeting Riyadh while regional hostilities remain elevated."
-      ]
-    },
-    {
-      "source": "Louie from Towards AI",
-      "title": "$299.40 this weekend. $499 on Monday.",
-      "url": "",
-      "published": "2026-12-04T15:05:38+00:00",
-      "bullets": [
-        "Towards AI is offering a 40% discount on its academy courses, including Full Stack AI Engineering and Agent Engineering, reducing the price from $499 to $299.40.",
-        "The promotional pricing is available using the code blackfriday40 and expires on Sunday, December 6, at 11:59 p.m. Eastern.",
-        "Full Stack AI Engineering is recommended for beginners covering RAG and agents, while Agent Engineering targets those looking to specialize in autonomous systems."
-      ]
-    },
-    {
-      "source": "FiftyPlusOne.news",
-      "title": "Why the assault weapons debate isn’t going anywhere",
-      "url": "",
-      "published": "2026-12-04T15:37:47+00:00",
-      "bullets": [
-        "The Supreme Court is weighing whether state and local bans on semiautomatic rifles violate the Second Amendment.",
-        "Polling shows that public opinion on gun regulations has remained remarkably steady for decades, with a plurality favoring stricter laws.",
-        "Gallup data indicates that 54 percent of Americans support a ban on the manufacture, possession, and sale of semiautomatic weapons."
-      ]
-    },
-    {
-      "source": "Gabe Fleisher",
-      "title": "Are Trump and Vance Headed for a Breakup?",
-      "url": "",
-      "published": "2026-12-04T13:40:03+00:00",
-      "bullets": [
-        "The publication preview raises questions regarding the future relationship between Donald Trump and JD Vance.",
-        "The newsletter addresses whether Chuck Schumer is serving his final term as Senate Democratic Leader.",
-        "Other topics teased in the mailbag include potential impeachment efforts against Trump and global election trends."
-      ]
-    },
-    {
-      "source": "Kasparov's Next Move",
-      "title": "Trump and Putin, Ever and Always",
-      "url": "",
-      "published": "2026-12-04T13:02:23+00:00",
-      "bullets": [
-        "President Trump maintains a defensive stance and displays admiration for Russian dictator Vladimir Putin.",
-        "Historian Andrew Roberts characterized Trump's actions as a startling American defection to the side of a dictator.",
-        "Trump has repeatedly defended Putin, called for Russia's readmission to the G8, and invited him to the G20 summit."
-      ]
-    },
-    {
-      "source": "Prof Robert Pape from Escalation Trap",
-      "title": "Netanyahu’s Plan to “Obliterate” Iran’s Energy — and Iran’s Most Likely Answer",
-      "url": "https://escalationtrap.substack.com/p/netanyahus-plan-to-obliterate-irans",
-      "published": "2026-12-04T12:53:36+00:00",
-      "bullets": [
-        "Prime Minister Netanyahu has readied Israel's air force and Mossad to execute a broad campaign obliterating Iran's energy infrastructure.",
-        "Israel requested United States defense support against anticipated Iranian counterattacks while indicating readiness to strike alone.",
-        "Israel's Mossad chief and military chief oppose a unilateral strike, and President Trump has advised waiting for a new government."
+        "Nidal Hasan was executed by a firing squad at Fort Hood on Saturday after the Supreme Court declined his final requests for a stay of execution.",
+        "Hasan had asked the Supreme Court to halt his execution so he could pursue post-conviction relief with legal representation.",
+        "Hasan was sentenced to death for the 2009 mass shooting at Fort Hood that killed 13 people and wounded over 30 others."
       ]
     },
     {
       "source": "G. Elliott Morris",
-      "title": "The future of media belongs to the Sickos",
+      "title": "If you’ve been enjoying Strength In Numbers",
       "url": "",
-      "published": "2026-12-04T12:02:44+00:00",
+      "published": "2026-12-05T19:02:38+00:00",
       "bullets": [
-        "Recent media reports claim that the newsletter boom is losing steam and facing a slowdown in revenue and signups.",
-        "Successful independent newsletters thrive by operating as relationship businesses rather than traditional content businesses.",
-        "The future of independent media belongs to highly engaged audiences and obsessed enthusiasts known as Sickos."
+        "The author is pitching paid memberships for the Strength In Numbers newsletter to support ongoing political data and analysis work.",
+        "Paying members receive exclusive benefits including Tuesday deep dives, original polling data, access to a members-only Discord server, and the full archive.",
+        "Memberships cost $90 annually, which helps fund both exclusive content and free public journalism projects."
+      ]
+    },
+    {
+      "source": "Louis-François from What's AI",
+      "title": "I'm starting a new podcast: the agents, skills and workflows of people I admire",
+      "url": "",
+      "published": "2026-12-05T14:02:32+00:00",
+      "bullets": [
+        "Louis-François Bouchard is launching a new podcast focused on the tools, skills, agents, and workflows used by experts.",
+        "The first episode features Bouchard detailing his own setup, including a Mac mini, an Obsidian vault, and automated overnight tasks.",
+        "Upcoming episodes will feature guests such as Paul Iusztin, Hamel Husain, Lucas Soares, and Shaw Talebi."
+      ]
+    },
+    {
+      "source": "Louis-François from Learn AI Together",
+      "title": "Last call for the community: 40% off ends December 6",
+      "url": "",
+      "published": "2026-12-05T15:02:05+00:00",
+      "bullets": [
+        "Learn AI Together is offering a 40 percent discount on all courses using the promo code blackfriday40.",
+        "The sale includes Full Stack AI Engineering and Agent Engineering, reducing their price from $499 to $299.40 each.",
+        "The promotion ends on December 6 at 11:59 p.m. Eastern."
+      ]
+    },
+    {
+      "source": "Your Local Epidemiologist",
+      "title": "YLE needs your help!",
+      "url": "",
+      "published": "2026-12-05T12:53:20+00:00",
+      "bullets": [
+        "Your Local Epidemiologist is asking readers to complete its annual reader survey by Monday morning.",
+        "Survey participation is currently under 3%, which is well below the typical 10% response rate.",
+        "Reader feedback from the survey directly shapes the newsletter's future topics, local editions, and webinars."
       ]
     },
     {
       "source": "Paul Krugman",
-      "title": "Corruption and the Fall of the American Empire",
+      "title": "Repost: Demography, Deportations and the Trump Stall",
       "url": "",
-      "published": "2026-12-04T11:26:19+00:00",
+      "published": "2026-12-05T11:30:48+00:00",
       "bullets": [
-        "The Trump administration severely damaged American international credibility and global alliances through isolationist and disruptive policies.",
-        "Nvidia sold advanced chips to China, undermining national security with the complicity of high-level Trump administration officials.",
-        "Administration officials, including Donald Trump and Howard Lutnick, impeded investigations into technology transfers due to personal financial stakes and bribes."
+        "Job growth in the United States has slowed significantly since Donald Trump returned to the White House, entering a period of stagnant employment known as the Trump Stall.",
+        "This employment slowdown is primarily driven by an aging Baby Boomer population combined with harsh immigration crackdowns that reduce labor supply.",
+        "The resulting lack of workers threatens to reduce tax revenues for public responsibilities and leaves key jobs unfilled, ultimately harming the nation's welfare and quality of life."
       ]
     },
     {
-      "source": "Lisa Needham from Public Notice",
-      "title": "An AR-15 victory would make Supreme Court reform more urgent",
+      "source": "Stephen Robinson from Public Notice",
+      "title": "Congress is obligated to impeach a lawless president",
       "url": "",
-      "published": "2026-12-04T11:17:28+00:00",
+      "published": "2026-12-05T11:17:26+00:00",
       "bullets": [
-        "The Supreme Court has consolidated cases regarding state-level bans on military-style semiautomatic rifles like the AR-15.",
-        "Conservative justices appear inclined to strike down these bans, which would invalidate similar restrictions across roughly ten jurisdictions.",
-        "A potential ruling in favor of AR-15s would further highlight the urgent need for Supreme Court reform stemming from flawed precedents like Heller."
-      ]
-    },
-    {
-      "source": "Kareem Abdul-Jabbar",
-      "title": "The Good Billionaire",
-      "url": "https://kareem.substack.com/p/the-good-billionaire",
-      "published": "2026-12-04T11:02:16+00:00",
-      "bullets": [
-        "Kareem Abdul-Jabbar reflects on the life and legacy of Warren Buffett, contrasting his down-to-earth persona with typical billionaires.",
-        "The article criticizes Major League Baseball owners for fueling an MLB lockout while franchise values have soared.",
-        "Additional topics include a forgotten Spencer Tracy film, jazz singer Jeri Southern, and various political and cultural notes."
+        "Stephen Robinson argues that Donald Trump has committed numerous impeachable offenses during his second term, including the recent Nvidia scandal and various abuses of executive authority.",
+        "The article asserts that Congress has a constitutional obligation to impeach a lawless president rather than waiting until 2029.",
+        "Despite historical difficulties in securing Republican votes for removal in the Senate, the author suggests that finding enough support for conviction remains possible."
       ]
     },
     {
       "source": "Robert Reich",
-      "title": "Warren Buffett was also wise about his family",
+      "title": "Let the Chips Fall Where They May | The Coffee Klatch for Saturday, December 5, 2026",
       "url": "",
-      "published": "2026-12-04T09:02:00+00:00",
+      "published": "2026-12-05T09:01:55+00:00",
       "bullets": [
-        "Warren Buffett chose not to leave his massive fortune to his descendants, providing them only with a college education before expecting them to work for a living.",
-        "Buffett earmarked over 99 percent of his remaining estate for charity, with his adult children responsible for overseeing the distribution.",
-        "The article argues that unlike Buffett's approach, the broader trillion-dollar wealth transfer among the top one percent risks concentrating economic control in generations who never worked for it."
+        "Robert Reich and Heather Lofthouse examine the political and economic implications of L’Affaire Huaing.",
+        "The discussion explores whether Howard Lutnick will take the fall or if the scandal will reach Trump.",
+        "The episode also covers the potential market impact on Nvidia and AI, Warren Buffett's legacy, and the American oligarchy."
+      ]
+    },
+    {
+      "source": "Heather Cox Richardson from Letters from an American",
+      "title": "December 4, 2026",
+      "url": "",
+      "published": "2026-12-05T08:11:07+00:00",
+      "bullets": [
+        "In a December interview, billionaire Elon Musk compared 80 percent of people to nonplayer characters with limited dialogue trees.",
+        "The concept of treating most people as inferior or scripted contrasts with the Declaration of Independence's premise that all individuals are created equal.",
+        "Throughout American history, elites and enslavers have consistently rejected the principle of human equality and popular consent in favor of hierarchical rule."
       ]
     }
   ],
-  "articles_processed": 33,
-  "articles_attempted": 34,
+  "articles_processed": 15,
+  "articles_attempted": 15,
   "publications": [
-    "The Bulwark",
-    "SCOTUSblog",
-    "Lisa Needham from Public Notice",
-    "John Ellis",
-    "Prof Robert Pape from Escalation Trap",
-    "Kareem Abdul-Jabbar",
-    "Citrini",
-    "G. Elliott Morris",
-    "Robert Reich",
-    "Aaron Rupar and Paul Waldman from Public Notice",
-    "FiftyPlusOne.news",
-    "AVDD",
-    "ProPublica",
-    "Onest Network",
-    "Phillips P. OBrien from Phillips’s",
-    "Gabe Fleisher",
-    "Scott Galloway",
-    "Mykola Bielieskov",
-    "Louie from Towards AI",
     "Slow Boring",
+    "The Bulwark",
+    "Louis-François from Learn AI Together",
+    "Your Local Epidemiologist",
+    "Robert Reich",
+    "Heather Cox Richardson from Letters from an American",
+    "Scott Galloway",
+    "SCOTUSblog",
     "Paul Krugman",
-    "Kasparov's Next Move"
+    "Stephen Robinson from Public Notice",
+    "ProPublica",
+    "G. Elliott Morris",
+    "Louis-François from What's AI"
   ],
-  "generated_at": "2026-12-04T21:23:24.984280+00:00",
+  "generated_at": "2026-12-05T21:09:20.282629+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-04-2123.json"
+  "archive_filename": "2026-12-05-2109.json"
 }
