@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-06",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-06T21:06:32.351360+00:00",
+    "filename": "2026-12-06-2106.json",
+    "articles_processed": 17,
+    "publications": [
+      "The Bulwark",
+      "Prof Robert Pape",
+      "Paul Krugman",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "John Ellis",
+      "Robert Reich",
+      "Azeem Azhar, Exponential View",
+      "Charlotte Clymer from Charlotte's Web Thoughts",
+      "Prof Robert Pape from Escalation Trap",
+      "John Ellis from Political News Items",
+      "Scott Galloway"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-05",
     "run_label": "7 AM",
     "generated_at": "2026-12-05T21:09:20.282629+00:00",
