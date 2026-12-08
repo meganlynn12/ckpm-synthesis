@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-08",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-08T02:48:25.434228+00:00",
+    "filename": "2026-12-08-0248.json",
+    "articles_processed": 24,
+    "publications": [
+      "Jacob Morgan",
+      "SCOTUSblog",
+      "Galen Druke",
+      "Silver Bulletin",
+      "Gabe Fleisher",
+      "The Freedom Frequency",
+      "Azeem Azhar, Exponential View",
+      "Slow Boring",
+      "Robert Reich",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "The Bulwark",
+      "Scott Galloway",
+      "Eric Giannella, Ben Molin, and Rachael Zuppke from Can We Still Govern?",
+      "Onest Network",
+      "Prof Robert Pape"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-06",
     "run_label": "7 AM",
     "generated_at": "2026-12-06T21:06:32.351360+00:00",

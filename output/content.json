@@ -1,212 +1,292 @@
 {
-  "date": "2026-12-06",
-  "narrative_summary": "A convergence of institutional shifts and technological disruptions is driving profound institutional realignment across both domestic politics and global security. In Washington, Senate Leader Chuck Schumer's impending 2028 retirement and mounting bipartisan pushback against Nvidia CEO Jensen Huang's Capitol Hill testimony illustrate a shifting legislative and accountability landscape. Simultaneously, rapid advancements in autonomous artificial intelligence and cybersecurity vulnerabilities are forcing tech labs to accelerate post-quantum defenses even as experts warn of unchecked recursive capabilities. Globally, rising geopolitical flashpoints in the Middle East and Ukraine underscore persistent transatlantic security dilemmas and the urgent need for defense industrial independence. Together, these developments signal a pivotal transition era defined by institutional renewal, shifting power dynamics, and the destabilizing velocity of emerging technologies.",
+  "date": "2026-12-08",
+  "narrative_summary": "",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "BREAKING: Chuck Schumer Won’t Seek Reelection in 2028",
-      "url": "https://www.thebulwark.com/p/breaking-chuck-schumer-wont-seek",
-      "published": "2026-12-06T21:04:32+00:00",
+      "title": "Candace Owens Is Getting the Candace Owens Treatment",
+      "url": "https://www.thebulwark.com/p/candace-owens-is-getting-the-candace-owens-treatment-conspiracy-theories-glacier",
+      "published": "2026-12-08T01:10:27+00:00",
       "bullets": [
-        "Senate Democratic Leader Chuck Schumer announced he will not seek reelection in 2028.",
-        "The announcement sets up a major decision for Representative Alexandria Ocasio-Cortez regarding her political future in 2028.",
-        "Insiders and former staffers shared behind-the-scenes accounts of Schumer's legacy, including his efforts to save Obamacare."
+        "Far-right podcaster Candace Owens is facing a revolt from fellow conspiracy theorists who accuse her of working for the deep state.",
+        "The backlash erupted after Owens promoted Glacier, a privacy app that some online figures claim has ties to the intelligence community.",
+        "The internal feud highlights growing paranoia and division within the MAGA-aligned conspiracy theorist ecosystem."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "Trump Has His Eye on a Replacement for Pete Hegseth",
-      "url": "https://www.thebulwark.com/p/scoop-the-cia-had-secret-role-in",
-      "published": "2026-12-06T19:59:23+00:00",
+      "title": "Trump’s Bizarre Speeches Are Becoming Impossible to Spin (w/ Aaron Rupar)",
+      "url": "https://www.thebulwark.com/p/trumps-bizarre-speeches-are-becoming",
+      "published": "2026-12-07T22:48:30+00:00",
       "bullets": [
-        "Marc Polymeropoulos and Michael Weiss discuss Jensen Huang's Senate testimony regarding his SF-86 disclosures and Q clearance on their podcast Reporter & the Spy.",
-        "The hosts analyze Donald Trump's pressure on European allies to purchase American weapons and Europe's push for an independent defense industrial base.",
-        "The episode also covers Ukraine's covert operations against Russia and their implications for the ongoing conflict and transatlantic security."
+        "George Conway and journalist Aaron Rupar discuss Donald Trump's increasingly erratic public appearances and the fantasy world constructed by his inner circle.",
+        "Rupar is known for sharing unedited Trump footage that is frequently omitted from standard evening news broadcasts.",
+        "The conversation explores whether Trump's potential reaction to losing political power might compel Republicans to remove him from office."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "Paul Ryan Thinks Stephen Miller Could Derail Trump’s Second Term Agenda",
-      "url": "https://www.thebulwark.com/p/paul-ryan-thinks-stephen-miller-could",
-      "published": "2026-12-06T19:21:39+00:00",
+      "title": "Bill Kristol: Trump Has Another Slush Fund",
+      "url": "https://www.thebulwark.com/p/bill-kristol-trump-has-another-slush",
+      "published": "2026-12-07T20:39:22+00:00",
       "bullets": [
-        "Former House Speaker Paul Ryan discussed the abandonment of fiscal conservatism and national debt risks with Catherine Rampell.",
-        "Ryan addressed growing Republican discontent over Donald Trump's tariffs.",
-        "The discussion also covered Ryan's reaction to Stephen Miller's promotion and his advice for House Speaker Hakeem Jeffries."
+        "President Trump is allegedly using federal lawsuit settlement funds to finance construction projects in Washington, D.C.",
+        "While the attorney general defends the practice as legal, critics argue it violates the constitutional power of the purse reserved for Congress.",
+        "Mike Waltz has assumed the role of White House press secretary to defend administration actions."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "The \"Crazy\" Security Risk Trump Took Aboard Air Force One (w/ Julia Curlee) | Bulwark on Sunday",
-      "url": "https://www.thebulwark.com/p/the-nvidia-scandal-has-a-mountain",
-      "published": "2026-12-06T17:48:04+00:00",
+      "title": "Huangageddon",
+      "url": "https://www.thebulwark.com/p/huangageddon",
+      "published": "2026-12-07T18:06:22+00:00",
       "bullets": [
-        "Former CIA officer and NSC official Julia Curlee joins Bill Kristol to discuss national security risks and government accountability.",
-        "The discussion covers Donald Trump's disregard for intelligence warnings and the apparent failure to investigate Chinese espionage.",
-        "The conversation also addresses the Jensen Huang scandal, the politicization of the Justice Department, and upcoming congressional scrutiny of Silicon Valley billionaires."
+        "Jensen Huang and Nvidia have created potential national security and financial crises by functioning as a central bank of AI through complex financing protocols.",
+        "Nvidia facilitates chip sales to customers who cannot afford them by connecting buyers with prospective revenue sources and structuring debt.",
+        "This reliance on inflated asset values and questionable debt mirrors the systemic risks that triggered the 2008 subprime mortgage financial crisis."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "MAGA Men Revolt After Trumper Tells Them to Marry, Get Jobs",
-      "url": "https://www.thebulwark.com/p/maga-men-revolt-after-trumper-tells-them-to-marry-get-jobs",
-      "published": "2026-12-06T13:02:09+00:00",
+      "title": "MAGA Mondays: Dan Bongino Has a Full-Blown MAGA Revolt on His Hands",
+      "url": "https://www.thebulwark.com/p/maga-mondays-dan-bongino-has-a-full",
+      "published": "2026-12-07T17:46:18+00:00",
       "bullets": [
-        "Turning Point USA staffer Tyler Bowyer urged disaffected MAGA men to marry, have children, attend church, and pursue traditional blue-collar trades.",
-        "Bowyer's advice provoked backlash from young conservative men who argued the current economy is stacked against them and dismissed manual labor jobs.",
-        "Critics on the right also accused Bowyer of hypocrisy for pushing grueling physical work while holding a white-collar political role."
+        "Dan Bongino is facing a growing backlash from right-wing critics and former allies.",
+        "Donald Trump has introduced new plans aimed at remaking the government in Washington.",
+        "MAGA influencers are drawing attention for increasingly bizarre behavior both domestically and internationally."
+      ]
+    },
+    {
+      "source": "The Bulwark",
+      "title": "Chuck Schumer and the Twilight of the Boomers",
+      "url": "https://www.thebulwark.com/p/chuck-schumer-and-the-twilight-of-the-boomers-senate-leader-democrats-majority-retire-2028",
+      "published": "2026-12-07T14:28:45+00:00",
+      "bullets": [
+        "Chuck Schumer announced he will not seek re-election in 2028, signaling the final chapter of his decades-long career.",
+        "Schumer's departure marks the end of an era for a specific generation of political leaders who rose to prominence in the 1980s and 1990s.",
+        "His legacy includes a mix of major legislative contributions, media-focused strategies, and distinctive personal quirks."
+      ]
+    },
+    {
+      "source": "Slow Boring",
+      "title": "The politics of getting things built",
+      "url": "https://www.slowboring.com/p/the-politics-of-getting-things-built",
+      "published": "2026-12-07T23:01:03+00:00",
+      "bullets": [
+        "Representative Josh Harder was recently interviewed by Slow Boring to discuss housing and permitting reform.",
+        "The discussion focused on the future direction of the abundance agenda.",
+        "President Donald Trump signed the Bipartisan American Affordability and Jobs Act."
+      ]
+    },
+    {
+      "source": "Slow Boring",
+      "title": "Reminder: Help us help people",
+      "url": "https://www.slowboring.com/p/reminder-help-us-help-people",
+      "published": "2026-12-07T16:02:03+00:00",
+      "bullets": [
+        "Slow Boring is holding its final day of fundraising in partnership with Give Directly to support programming in Rwandan villages.",
+        "The publication's readers are recognized as the largest single referral source in Give Directly's history.",
+        "Donations made this year benefit from a 1.5 to 1 match provided by an anonymous donor."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "My 2027 Predictions",
-      "url": "https://www.profgmedia.com/p/my-2027-predictions-e4a",
-      "published": "2026-12-06T18:12:31+00:00",
+      "title": "AOC Could Be the Biggest Winner of Schumer's Retirement Announcement",
+      "url": "https://www.profgmedia.com/p/aoc-could-be-the-biggest-winner-of",
+      "published": "2026-12-08T00:13:05+00:00",
       "bullets": [
-        "Scott Galloway is hosting a live event for subscribers on December 7 to grade 2026 predictions and reveal forecasts for 2027.",
-        "A new deep dive explores whether remote work environments hinder the training and hiring of entry-level employees.",
-        "Research indicates that when factoring in AI tools like ChatGPT, Google's actual search market share is closer to 85% rather than the widely quoted 91%."
+        "Senator Chuck Schumer announced he is retiring at the end of his term in 2028, triggering a potential Democratic power struggle.",
+        "Commentators are evaluating whether Representative Alexandria Ocasio-Cortez might pursue Schumer's Senate seat or the presidency.",
+        "Newly released testimony shows Nvidia CEO Jensen Huang repeatedly avoided congressional questions regarding the company's business with China."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "How This Restaurant Mogul Thrives In a Notoriously Difficult Industry",
-      "url": "https://www.profgmedia.com/p/how-this-restaurant-mogul-thrives",
-      "published": "2026-12-06T11:02:36+00:00",
+      "title": "The Job Market Is Weaker Than It Looks + Why Jensen Huang Isn't Indispensable",
+      "url": "https://www.profgmedia.com/p/the-job-market-is-weaker-than-it",
+      "published": "2026-12-07T17:49:41+00:00",
       "bullets": [
-        "Ed Elson and restaurant mogul Danny Meyer discuss the foundations of building an enduring hospitality empire.",
-        "The conversation explores essential hiring strategies, employee development, and the critical role of hospitality in business success.",
-        "Meyer and Elson analyze the current challenges facing the restaurant industry and strategies for businesses to stand out."
+        "Scott Galloway discusses how headline job numbers overlook issues related to underemployment and gig work.",
+        "The episode examines whether Nvidia's board made the right decision in bringing back Jensen Huang.",
+        "Galloway shares insights from his early experience on the University of California Board of Regents and offers advice on moving past wasted years."
       ]
     },
     {
-      "source": "John Ellis",
-      "title": "Alternate Shots.",
-      "url": "https://substack.news-items.com/p/alternate-shots-e41",
-      "published": "2026-12-06T13:02:31+00:00",
+      "source": "Scott Galloway",
+      "title": "REPLAY: Schumer Retires and the Democratic Party Awaits AOC’s Next Move",
+      "url": "https://www.profgmedia.com/p/replay-schumer-retires-and-the-democratic",
+      "published": "2026-12-07T17:26:55+00:00",
       "bullets": [
-        "The 'Alternate Shots' podcast episode #46 discusses global conflicts including wars in the Middle East and Ukraine alongside hybrid warfare in Europe.",
-        "The episode covers geopolitical and domestic developments such as Kim Jong Un in Beijing, Jensen Huang on Capitol Hill, and unchecked advancements in artificial intelligence.",
-        "Lighter topics on the show include the best books of 2026, the return of Tiger Woods, and MLB Commissioner Rob Manfred."
+        "This content is a replay of Monday's Raging Moderates livestream featuring Scott and Jessica.",
+        "The discussion centers on political shifts including Chuck Schumer's retirement and Alexandria Ocasio-Cortez's future moves.",
+        "Listeners are encouraged to access further media content through the Prof G Substack app."
       ]
     },
     {
-      "source": "John Ellis",
-      "title": "Weekend Edition.",
-      "url": "https://substack.news-items.com/p/weekend-edition-880",
-      "published": "2026-12-06T10:29:40+00:00",
+      "source": "SCOTUSblog",
+      "title": "Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illinois House speaker",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/",
+      "published": "2026-12-07T17:09:00+00:00",
       "bullets": [
-        "Dwarkesh Patel argues that using potentially unaligned AI models for recursive self-improvement is far more dangerous than releasing them to the public.",
-        "Mustafa Suleyman warns about the impending arrival of Self Sustaining Agents capable of generating revenue, owning assets, and operating autonomously without requiring AGI or recursive self-improvement.",
-        "OpenAI and Anthropic accelerated their timelines to adopt post-quantum cryptography by the first half of 2027 after unreleased models exposed weaknesses in existing encryption systems."
+        "The Supreme Court declined to act on several high-profile petitions, including Donald Trump's challenge to an $83.3 million defamation jury award.",
+        "The justices denied review in more than 200 other cases, leaving in place a 9th Circuit ruling regarding executive agency regulation authority.",
+        "Justice Neil Gorsuch dissented from the denial of a petition concerning legislative power delegation and wrote a statement on another case."
       ]
     },
     {
-      "source": "Charlotte Clymer from Charlotte's Web Thoughts",
-      "title": "AOC Should Run for President in 2036",
+      "source": "SCOTUSblog",
+      "title": "A new addition to the oral argument docket",
+      "url": "https://www.scotusblog.com/2026/12/new-addition-to-the-oral-argument-docket/",
+      "published": "2026-12-07T14:00:00+00:00",
+      "bullets": [
+        "The Supreme Court added Abrams v. United States to its oral argument docket following a private conference.",
+        "The court denied stay of execution requests from Nidal Hasan, who was subsequently executed by firing squad on Saturday.",
+        "The justices begin a three-day argument session addressing cases concerning parental rights, voting requirements, deportation practices, and religious freedom."
+      ]
+    },
+    {
+      "source": "Onest Network",
+      "title": "5 at 5: Congress weighs curbing Trump’s Iran war. Netanyahu faces a confidence vote.",
+      "url": "https://www.onestnetwork.com/5-at-5-congress-weighs-curbing-trumps-iran-war-netanyahu-faces-a-confidence-vote/",
+      "published": "2026-12-07T22:05:31+00:00",
+      "bullets": [
+        "Congressional Democrats are leveraging an upcoming government funding deadline to push for restrictions on unauthorized military operations against Iran.",
+        "Israeli challenger Gadi Eisenkot has formed a government, setting a deadline of December 14 for a confidence vote that could unseat Prime Minister Benjamin Netanyahu.",
+        "Britain pledged new long-range missiles for Ukraine beginning in January, while President Zelenskyy urgently requested Patriot interceptors to defend against Russian attacks."
+      ]
+    },
+    {
+      "source": "Silver Bulletin",
+      "title": "Actually, maybe AOC should run for president",
       "url": "",
-      "published": "2026-12-06T18:51:19+00:00",
+      "published": "2026-12-07T23:15:07+00:00",
       "bullets": [
-        "Senator Schumer announced he will retire at the conclusion of his current term in 2028.",
-        "Charlotte Clymer argues that Representative AOC has built strong bridges with moderates and emerged as a savvy political communicator.",
-        "Clymer suggests AOC should wait until 2036 to run for president to avoid severe liabilities regarding her national leftist brand and relative youth."
-      ]
-    },
-    {
-      "source": "Zvi Mowshowitz from Don't Worry About the Vase",
-      "title": "Congress Roasts Jensen Huang",
-      "url": "",
-      "published": "2026-12-06T16:53:15+00:00",
-      "bullets": [
-        "Nvidia CEO Jensen Huang faced intense bipartisan criticism during congressional testimony for his aggressive lobbying, chip sales to China, and alleged export control violations.",
-        "Rather than showing humility, Huang antagonized the Senate and likely committed perjury, further exacerbating lawmakers' anger.",
-        "Following the testimony and revelations of material weaknesses in internal controls, Nvidia delayed its 10-Q filing and its stock price dropped."
-      ]
-    },
-    {
-      "source": "Prof Robert Pape from Escalation Trap",
-      "title": "Last Call — Chuck Hagel on Who Decides When America Goes to War",
-      "url": "",
-      "published": "2026-12-06T14:57:46+00:00",
-      "bullets": [
-        "Prof Robert Pape is hosting a live global briefing with former Secretary of Defense Chuck Hagel on December 7, 2026, to discuss war powers and U.S. foreign conflicts.",
-        "Congress faces a funding deadline on December 11, 2026, with lawmakers attempting to restrict Pentagon funding for unauthorized offensive operations against Iran.",
-        "Rising geopolitical tensions include tanker explosions in the Strait of Hormuz and Polish proposals for NATO to intercept Russian missiles over Ukraine."
-      ]
-    },
-    {
-      "source": "Prof Robert Pape",
-      "title": "Putin’s Winter — Watch the Full Briefing",
-      "url": "",
-      "published": "2026-12-06T14:43:37+00:00",
-      "bullets": [
-        "Prof Robert Pape briefed members on December 2, 2026, regarding Putin's winter strategy against Ukraine.",
-        "Putin is expected to target Ukraine's electrical grid to create a severe humanitarian crisis, prompting Ukrainian retaliation.",
-        "Despite stagnant territorial gains and high casualty ratios, Putin is likely to escalate attacks against civilians rather than stop fighting.",
-        "Europe is steadily banding together against Putin's attempts to divide allies, supported by a sliding scale of assistance tied to Russian aggression."
-      ]
-    },
-    {
-      "source": "John Ellis from Political News Items",
-      "title": "Handoverism.",
-      "url": "",
-      "published": "2026-12-05T12:30:41+00:00",
-      "bullets": [
-        "AI labs are currently pursuing a default trajectory reliant on handoverism, which involves planning to eventually let artificial intelligence take charge.",
-        "Commentators note that alternative proposals intended to keep humans in charge are similarly extreme, unstable, or rely on unproven steps.",
-        "Without a viable alternative to superintelligence development or handoverism, the industry lacks a secure strategy for managing future advanced AI systems."
-      ]
-    },
-    {
-      "source": "Paul Krugman",
-      "title": "A New Agenda for Healthcare Reform, Part II",
-      "url": "https://paulkrugman.substack.com/p/a-new-agenda-for-healthcare-reform-ee6&coupon=367e7c82",
-      "published": "2026-12-06T12:13:14+00:00",
-      "bullets": [
-        "Democrats will likely be limited to congressional investigations rather than major legislation until 2029 due to presidential vetoes.",
-        "A favorable Senate map in 2028 creates a strong possibility for a Democratic trifecta by 2029.",
-        "Democrats should use the anticipated 2029 healthcare crisis to pursue major policy initiatives focused on universal health insurance coverage."
-      ]
-    },
-    {
-      "source": "Azeem Azhar, Exponential View",
-      "title": "🔮 The internet under attack; the first month above 2°C & human-robot love++",
-      "url": "",
-      "published": "2026-12-06T09:55:01+00:00",
-      "bullets": [
-        "Azeem Azhar's briefing highlights concerns about the internet under attack, a recent temperature milestone exceeding 2°C, and emerging trends in human-robot relationships.",
-        "Bain & Company research projects that AI will shift $4.7 trillion in corporate profit by 2035, impacting 71 percent of sectors structurally.",
-        "Commentary examines how internet commoditization has driven media companies toward risk aversion, while technologies like AI continue to reshape publishing and cultural production."
+        "Senate Majority Leader Chuck Schumer announced he will not seek re-election in 2028.",
+        "While running for the Senate is viewed as a safer bet for Alexandria Ocasio-Cortez, she also has a potential opportunity to pursue the presidency.",
+        "Ocasio-Cortez could technically run for both offices because New York's Senate primary filing deadline is not until early April 2028."
       ]
     },
     {
       "source": "Robert Reich",
-      "title": "Sunday thought: Trump’s End",
+      "title": "“Wealth and Poverty” Class 12: How climate change worsens inequality",
       "url": "",
-      "published": "2026-12-06T09:01:52+00:00",
+      "published": "2026-12-07T22:01:15+00:00",
       "bullets": [
-        "Congressional Republicans are increasingly defying Donald Trump by investigating Nvidia chips funneled to the Chinese military and questioning Commerce Secretary Howard Lutnick.",
-        "Robert Reich compares the current political dynamic to the Watergate scandal, suggesting that Republican willingness to follow financial trails signals diminishing presidential power.",
-        "Trump faces a shrinking political base, fading media attention, and potential irrelevance as his influence declines."
+        "Robert Reich's course lecture examines how climate change exacerbates wealth, income, racial, and geographic inequality.",
+        "The lesson explores the concept of environmental justice and how different communities are disproportionately affected by climate issues.",
+        "Recommended readings highlight topics such as racial health disparities, historical housing policies, environmental racism, and corporate perspectives on climate change."
+      ]
+    },
+    {
+      "source": "Zvi Mowshowitz from Don't Worry About the Vase",
+      "title": "AI Research Into Cryptography Is Paused",
+      "url": "",
+      "published": "2026-12-07T22:03:20+00:00",
+      "bullets": [
+        "Leading AI labs including Anthropic, OpenAI, and Google have paused their research into cryptography after making faster-than-expected progress on breaking encryption.",
+        "The Trump administration requested the research pause and the NSA issued public warnings and guidelines due to fears that China could steal the technology.",
+        "The NSA is currently collaborating closely with AI companies to manage the encryption crisis and verify new algorithms securely."
+      ]
+    },
+    {
+      "source": "The Freedom Frequency",
+      "title": "Robert E. Hall, Master of “Microfoundations”",
+      "url": "",
+      "published": "2026-12-07T20:01:20+00:00",
+      "bullets": [
+        "Robert Hall and Michael Woodford were awarded the Nobel Prize in Economic Sciences for their pioneering work on the microeconomic foundations of macroeconomic stabilization.",
+        "Hall contributed extensively to economic research by studying tax incentives, the flat tax, firm markups, labor markets, and consumer behavior.",
+        "His work on consumer behavior improved upon traditional Keynesian models by better explaining how individuals smooth consumption over their lifetimes."
+      ]
+    },
+    {
+      "source": "Prof Robert Pape",
+      "title": "The Last Drops — When Blockades Provoke Blowback",
+      "url": "",
+      "published": "2026-12-07T19:08:39+00:00",
+      "bullets": [
+        "CIA Director John Ratcliffe stated that upcoming blockades will eliminate Iran's oil income by the end of December 2026.",
+        "Author Robert Pape argues that severe economic blockades often fail to force submission and instead provoke military blowback, drawing parallels to the 1941 oil embargo on Japan.",
+        "Pape outlines a timing rule where a cornered state strikes while it still retains a temporary military advantage before its resources are entirely exhausted."
+      ]
+    },
+    {
+      "source": "Galen Druke",
+      "title": "How AI Could Undo The Enlightenment",
+      "url": "",
+      "published": "2026-12-07T18:14:25+00:00",
+      "bullets": [
+        "An Anthropic mathematician reportedly used AI to prove the Riemann hypothesis, though the proof is too large for any human to fully read and understand.",
+        "Steven Strogatz and Alex Townsend explore in their new book how modern society relies heavily on complex math that even experts struggle to explain.",
+        "The article questions whether AI systems that generate unexplainable answers threaten Enlightenment principles by replacing human reason with blind acceptance of machine outputs."
+      ]
+    },
+    {
+      "source": "Gabe Fleisher",
+      "title": "Trump’s Lame Duck Status is Starting to Show",
+      "url": "",
+      "published": "2026-12-07T15:50:11+00:00",
+      "bullets": [
+        "President Trump's growing lame-duck status is becoming evident as Republican lawmakers are increasingly unwilling to risk their careers to protect him.",
+        "The House Freedom Caucus included a ban on stock trading for the president, executive branch officials, and the judiciary in its legislative priorities.",
+        "House Republican leaders were forced to introduce an updated stock-trading ban extending restrictions to the president, vice president, and Supreme Court justices following a conservative revolt."
+      ]
+    },
+    {
+      "source": "Azeem Azhar, Exponential View",
+      "title": "📈 Monday data: AI revenue hits $372 billion",
+      "url": "",
+      "published": "2026-12-07T15:40:04+00:00",
+      "bullets": [
+        "Global AI revenue reached an annualized run-rate of $372 billion in November, representing a fourfold increase over the previous year.",
+        "The AI economy is experiencing rapid growth, with total revenue doubling every six months.",
+        "Analysis of ten major AI labs showed that the majority of November job openings were focused on go-to-market positions."
+      ]
+    },
+    {
+      "source": "Jacob Morgan",
+      "title": "Weekly Briefing: AI Layoffs Are Backfiring, Goldman Sachs Warns of Slower Hiring, and CEOs Defend the 12-Hour Work…",
+      "url": "",
+      "published": "2026-12-07T15:00:29+00:00",
+      "bullets": [
+        "Companies that previously laid off workers due to AI adoption are now facing the need to rehire staff, with 71% of returning workers demanding higher salaries.",
+        "Gartner predicts that half of all companies cutting customer service headcounts due to AI will need to rehire employees for similar roles by 2027.",
+        "Organizations often eliminate personnel without fully understanding the critical institutional knowledge and unwritten processes those workers possess."
+      ]
+    },
+    {
+      "source": "Eric Giannella, Ben Molin, and Rachael Zuppke from Can We Still Govern?",
+      "title": "The Trump Administration’s Proposed SNAP Rule Would Increase Payment Error Rates and Reduce Coverage",
+      "url": "",
+      "published": "2026-12-07T14:17:27+00:00",
+      "bullets": [
+        "The Trump administration has proposed a new rule to end Broad-Based Categorical Eligibility for SNAP, which states currently use to expand program access for working families.",
+        "The authors estimate that terminating this policy would strip eligibility from nearly 13 percent of SNAP households and reduce benefits by approximately $7.4 billion annually.",
+        "The proposed rule relies on flawed and opaque analysis while threatening to increase payment error rates and force states to return larger shares of funding to the federal government."
       ]
     }
   ],
-  "articles_processed": 17,
-  "articles_attempted": 18,
+  "articles_processed": 24,
+  "articles_attempted": 29,
   "publications": [
-    "The Bulwark",
-    "Prof Robert Pape",
-    "Paul Krugman",
-    "Zvi Mowshowitz from Don't Worry About the Vase",
-    "John Ellis",
-    "Robert Reich",
+    "Jacob Morgan",
+    "SCOTUSblog",
+    "Galen Druke",
+    "Silver Bulletin",
+    "Gabe Fleisher",
+    "The Freedom Frequency",
     "Azeem Azhar, Exponential View",
-    "Charlotte Clymer from Charlotte's Web Thoughts",
-    "Prof Robert Pape from Escalation Trap",
-    "John Ellis from Political News Items",
-    "Scott Galloway"
+    "Slow Boring",
+    "Robert Reich",
+    "Zvi Mowshowitz from Don't Worry About the Vase",
+    "The Bulwark",
+    "Scott Galloway",
+    "Eric Giannella, Ben Molin, and Rachael Zuppke from Can We Still Govern?",
+    "Onest Network",
+    "Prof Robert Pape"
   ],
-  "generated_at": "2026-12-06T21:06:32.351360+00:00",
+  "generated_at": "2026-12-08T02:48:25.434228+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-06-2106.json"
+  "archive_filename": "2026-12-08-0248.json"
 }
