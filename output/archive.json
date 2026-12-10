@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-10",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-10T03:57:06.721563+00:00",
+    "filename": "2026-12-10-0357.json",
+    "articles_processed": 32,
+    "publications": [
+      "Scott Galloway",
+      "",
+      "Slow Boring",
+      "Kasparov's Next Move",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "The Bulwark",
+      "Prof Robert Pape from Escalation Trap",
+      "Heather Cox Richardson from Letters from an American",
+      "Azeem Azhar, Exponential View",
+      "Onest Network",
+      "Paul Krugman",
+      "Ruth Ben-Ghiat from Lucid",
+      "SCOTUSblog",
+      "John Ellis from Political News Items",
+      "ProPublica"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-08",
     "run_label": "7 AM",
     "generated_at": "2026-12-08T23:55:41.823323+00:00",
