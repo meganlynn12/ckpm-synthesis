@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-12",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-12T06:22:48.347385+00:00",
+    "filename": "2026-12-12-0622.json",
+    "articles_processed": 21,
+    "publications": [
+      "The Bulwark",
+      "Heather Cox Richardson from Letters from an American",
+      "G. Elliott Morris | Strength In Numbers",
+      "Azeem Azhar, Exponential View",
+      "The Freedom Frequency",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "Aaron Rupar and Paul Waldman from Public Notice",
+      "SCOTUSblog",
+      "Onest Network",
+      "Richard Haass, Home & Away",
+      "Kasparov's Next Move",
+      "Robert Reich"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-11",
     "run_label": "7 AM",
     "generated_at": "2026-12-11T06:25:21.041095+00:00",
