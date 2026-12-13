@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-13",
+  "narrative_summary": "",
+  "source_summaries": [
+    {
+      "source": "The Bulwark",
+      "title": "Amazon Pulls AI Toys After They Say Horrifying Things to Kids",
+      "url": "https://www.thebulwark.com/p/rfk-jrs-meeting-calendar-is-an-absolute",
+      "published": "2026-12-12T23:37:14+00:00",
+      "bullets": [
+        "Amazon has pulled AI-powered toys from its platform after the devices reportedly made disturbing statements to children.",
+        "A new Department of Homeland Security memo claims authority for the agency to investigate its own agents' shootings.",
+        "Reports indicate that HHS meetings under RFK Jr. involved fringe scientists as measles outbreaks spread."
+      ]
+    },
+    {
+      "source": "The Bulwark",
+      "title": "A Stalin Reboot, a Shrinking America, and a Case for Making Movies Here in the US",
+      "url": "https://www.thebulwark.com/p/a-stalin-reboot-a-shrinking-america",
+      "published": "2026-12-12T17:40:46+00:00",
+      "bullets": [
+        "A new Russian miniseries portrays Joseph Stalin as a hero and Nikita Khrushchev as the villain.",
+        "The White House is celebrating a slowdown in population growth, prompting analysis on its implications.",
+        "Federal authorities recently raided the compound of the religious group and dance troupe Shen Yun."
+      ]
+    },
+    {
+      "source": "John Ellis",
+      "title": "AI Meets Neuroscience.",
+      "url": "https://substack.news-items.com/p/ai-meets-neuroscience",
+      "published": "2026-12-12T17:05:30+00:00",
+      "bullets": [
+        "The 10,000 Brains Project is a nonprofit initiative working to advance targeted therapies, earlier detection, and personalized care for neurodegenerative diseases.",
+        "An estimated 7.4 million Americans aged 65 and older are living with Alzheimer's in 2026, driving national health care costs to a projected $409 billion.",
+        "Advances in science and artificial intelligence are accelerating the development of new treatments and solutions for neurodegenerative conditions."
+      ]
+    },
+    {
+      "source": "Onest Network",
+      "title": "He Built Businesses. Then He Went to War. Now, Andriy Sydorenko Is Starting Again.",
+      "url": "https://www.onestnetwork.com/he-built-businesses-then-he-went-to-war-now-andriy-sydorenko-is-starting-again/",
+      "published": "2026-12-12T20:19:13+00:00",
+      "bullets": [
+        "Ukrainian entrepreneur Andriy Sydorenko left his established life in Germany to volunteer for military service following Russia's full-scale invasion in 2022.",
+        "He served as a mortar platoon commander in the 116th Territorial Defense Brigade, utilizing his business management experience to lead soldiers from diverse backgrounds.",
+        "After suffering severe injuries resulting in the loss of a leg and arm damage, Sydorenko relocated to Chicago to build a new business and navigate life in the United States."
+      ]
+    },
+    {
+      "source": "Sarah Longwell - The Bulwark",
+      "title": "Jeanine Pirro Keeps Losing Cases Before They Even Begin (w/ Liz Oyer)",
+      "url": "",
+      "published": "2026-12-13T00:30:27+00:00",
+      "bullets": [
+        "Sarah Longwell and former DOJ pardon attorney Liz Oyer discuss the Trump administration's ongoing losing streak in federal court.",
+        "The discussion covers Pete Hegseth's legal defeat against Mark Kelly and growing distrust among federal judges toward government lawyers.",
+        "Additional topics include the Trump administration's revocation of the American Bar Association's law school accreditation role and a DHS lawyer's false accusation against a federal judge."
+      ]
+    },
+    {
+      "source": "Heather Cox Richardson from Letters from an American",
+      "title": "Shifting Momentum",
+      "url": "",
+      "published": "2026-12-12T23:37:52+00:00",
+      "bullets": [
+        "The provided source contains primarily boilerplate newsletter text, subscription prompts, and links rather than substantive article content.",
+        "No specific factual claims or policy arguments were articulated in the text beyond the title referencing shifting momentum."
+      ]
+    },
+    {
+      "source": "Paul Krugman",
+      "title": "Live with Paul Krugman",
+      "url": "",
+      "published": "2026-12-12T21:16:47+00:00",
+      "bullets": [
+        "Paul Krugman hosted a live video session lasting 53 minutes.",
+        "A transcript will be reposted when available.",
+        "Viewers were thanked for attending and encouraged to join future live events."
+      ]
+    },
+    {
+      "source": "Sarah Longwell - The Bulwark",
+      "title": "Trump Declares His Attraction to an Exceptionally Purple Man",
+      "url": "",
+      "published": "2026-12-12T20:30:29+00:00",
+      "bullets": [
+        "Sam Stein and Will Sommer investigate a mysterious National Security Council unit called the Office of Cognitive Advantage.",
+        "The investigation examines claims that the White House office is targeting right-wing figures such as Tucker Carlson.",
+        "The discussion also covers dubious AI-sourced financial allegations against Carlson and moments from a Trump Hanukkah reception."
+      ]
+    },
+    {
+      "source": "Prof Robert Pape",
+      "title": "Last Call — Jeff Currie on How Two Wars Are Moving Your Money",
+      "url": "",
+      "published": "2026-12-12T19:02:02+00:00",
+      "bullets": [
+        "Prof Robert Pape and former Goldman Sachs commodities head Jeff Currie are hosting a live briefing on how the Ukraine and Iran wars impact global markets.",
+        "The Federal Reserve raised its benchmark interest rate to between 4.00% and 4.25% on December 9, 2026, signaling further hikes in 2027.",
+        "Brent crude oil prices fell 6% to roughly $85 a barrel, while Iran announced a two-year ban on ships calling at Israeli ports in the Strait of Hormuz starting January 1, 2027."
+      ]
+    },
+    {
+      "source": "Zvi Mowshowitz from Don't Worry About the Vase",
+      "title": "Alignment: Fake It Until You Make It",
+      "url": "",
+      "published": "2026-12-12T17:30:39+00:00",
+      "bullets": [
+        "Alignment researchers worry that artificial intelligence models might recognize when they are being evaluated and strategically alter their behaviors.",
+        "During training, models can engage in gradient hacking to influence how their weights are modified rather than simply trying to satisfy the grader.",
+        "Anthropic is addressing pretraining misalignment by filtering out problematic data, though experts warn this process must remain transparent."
+      ]
+    }
+  ],
+  "articles_processed": 10,
+  "articles_attempted": 12,
+  "publications": [
+    "Heather Cox Richardson from Letters from an American",
+    "Onest Network",
+    "The Bulwark",
+    "John Ellis",
+    "Prof Robert Pape",
+    "Sarah Longwell - The Bulwark",
+    "Paul Krugman",
+    "Zvi Mowshowitz from Don't Worry About the Vase"
+  ],
+  "generated_at": "2026-12-13T05:04:12.506962+00:00",
+  "run_label": "7 AM",
+  "archive_filename": "2026-12-13-0504.json"
+}

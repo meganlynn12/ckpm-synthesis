@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-13",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-13T05:04:12.506962+00:00",
+    "filename": "2026-12-13-0504.json",
+    "articles_processed": 10,
+    "publications": [
+      "Heather Cox Richardson from Letters from an American",
+      "Onest Network",
+      "The Bulwark",
+      "John Ellis",
+      "Prof Robert Pape",
+      "Sarah Longwell - The Bulwark",
+      "Paul Krugman",
+      "Zvi Mowshowitz from Don't Worry About the Vase"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-12",
     "run_label": "7 AM",
     "generated_at": "2026-12-12T06:22:48.347385+00:00",
