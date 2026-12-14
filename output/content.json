@@ -1,130 +1,117 @@
 {
-  "date": "2026-12-13",
-  "narrative_summary": "",
+  "date": "2026-12-14",
+  "narrative_summary": "Current political reporting reveals intense realignment and personnel friction across both domestic and international spheres. Domestically, high-profile figures like Senator John Fetterman face scrutiny over shifting policy alignments, while internal West Wing departures under Stephen Miller and potential congressional exits signal ongoing turbulence within leadership ranks. Concurrently, early posturing for the 2028 Republican primary highlights looming foreign policy fault lines between prospective contenders like JD Vance and Rand Paul. Internationally, strategic tensions are compounded by President Trump's dismissal of intelligence showing Russian and Chinese military support for Iran, directly impacting regional U.S. force security. This geopolitical friction echoes in European nuclear deterrence dynamics, where Russian dismissals of allied capabilities overlook fundamental second-strike realities.",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "Amazon Pulls AI Toys After They Say Horrifying Things to Kids",
-      "url": "https://www.thebulwark.com/p/rfk-jrs-meeting-calendar-is-an-absolute",
-      "published": "2026-12-12T23:37:14+00:00",
+      "title": "Fetterman Says His Party Left Him. The Receipts Say Otherwise.",
+      "url": "https://www.thebulwark.com/p/fetterman-says-his-democratic-party-left-him-receipts-say-otherwise",
+      "published": "2026-12-14T01:29:31+00:00",
       "bullets": [
-        "Amazon has pulled AI-powered toys from its platform after the devices reportedly made disturbing statements to children.",
-        "A new Department of Homeland Security memo claims authority for the agency to investigate its own agents' shootings.",
-        "Reports indicate that HHS meetings under RFK Jr. involved fringe scientists as measles outbreaks spread."
+        "Senator John Fetterman has claimed that his political values remain unchanged while his party shifted away from him.",
+        "An analysis of Fetterman's past statements, tweets, and policy positions shows that his views have significantly shifted toward those of Donald Trump and MAGA Republicans.",
+        "Fetterman has flip-flopped on major issues like Medicare for All, sanctuary cities, and the filibuster, while adopting a more cooperative disposition toward political opponents."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "A Stalin Reboot, a Shrinking America, and a Case for Making Movies Here in the US",
-      "url": "https://www.thebulwark.com/p/a-stalin-reboot-a-shrinking-america",
-      "published": "2026-12-12T17:40:46+00:00",
+      "title": "Stephen Miller Finally Got His Dream Job. Now Everyone’s Quitting.",
+      "url": "https://www.thebulwark.com/p/stephen-miller-finally-got-his-dream",
+      "published": "2026-12-13T22:02:44+00:00",
       "bullets": [
-        "A new Russian miniseries portrays Joseph Stalin as a hero and Nikita Khrushchev as the villain.",
-        "The White House is celebrating a slowdown in population growth, prompting analysis on its implications.",
-        "Federal authorities recently raided the compound of the religious group and dance troupe Shen Yun."
+        "Senator Bill Cassidy is trying to reclaim his legacy by emphasizing his vote to impeach Donald Trump.",
+        "Stephen Miller is facing a White House staffing exodus as aides depart his administration.",
+        "Mike Johnson may be preparing to leave Congress to capitalize on his tenure as Speaker."
       ]
     },
     {
-      "source": "John Ellis",
-      "title": "AI Meets Neuroscience.",
-      "url": "https://substack.news-items.com/p/ai-meets-neuroscience",
-      "published": "2026-12-12T17:05:30+00:00",
+      "source": "The Bulwark",
+      "title": "Kash Patel Just Handed Russian Intelligence a Gift",
+      "url": "https://www.thebulwark.com/p/kash-patel-just-handed-russian-intelligence",
+      "published": "2026-12-13T21:06:25+00:00",
       "bullets": [
-        "The 10,000 Brains Project is a nonprofit initiative working to advance targeted therapies, earlier detection, and personalized care for neurodegenerative diseases.",
-        "An estimated 7.4 million Americans aged 65 and older are living with Alzheimer's in 2026, driving national health care costs to a projected $409 billion.",
-        "Advances in science and artificial intelligence are accelerating the development of new treatments and solutions for neurodegenerative conditions."
+        "Marc Polymeropoulos and Michael Weiss discuss Marco Rubio's stance on Volodymyr Zelensky and Ukraine's relationship with Donald Trump.",
+        "The podcast examines Kash Patel's trip to Moscow and the historical failure of high-level intelligence engagement with Russia.",
+        "The hosts also break down a House Intelligence Committee report regarding the CIA's treatment of Havana syndrome victims."
       ]
     },
     {
-      "source": "Onest Network",
-      "title": "He Built Businesses. Then He Went to War. Now, Andriy Sydorenko Is Starting Again.",
-      "url": "https://www.onestnetwork.com/he-built-businesses-then-he-went-to-war-now-andriy-sydorenko-is-starting-again/",
-      "published": "2026-12-12T20:19:13+00:00",
+      "source": "The Bulwark",
+      "title": "Chaos in the White House (w/ Sarah Matthews) | Bulwark on Sunday",
+      "url": "https://www.thebulwark.com/p/chaos-in-the-white-house-w-sarah",
+      "published": "2026-12-13T18:05:08+00:00",
       "bullets": [
-        "Ukrainian entrepreneur Andriy Sydorenko left his established life in Germany to volunteer for military service following Russia's full-scale invasion in 2022.",
-        "He served as a mortar platoon commander in the 116th Territorial Defense Brigade, utilizing his business management experience to lead soldiers from diverse backgrounds.",
-        "After suffering severe injuries resulting in the loss of a leg and arm damage, Sydorenko relocated to Chicago to build a new business and navigate life in the United States."
-      ]
-    },
-    {
-      "source": "Sarah Longwell - The Bulwark",
-      "title": "Jeanine Pirro Keeps Losing Cases Before They Even Begin (w/ Liz Oyer)",
-      "url": "",
-      "published": "2026-12-13T00:30:27+00:00",
-      "bullets": [
-        "Sarah Longwell and former DOJ pardon attorney Liz Oyer discuss the Trump administration's ongoing losing streak in federal court.",
-        "The discussion covers Pete Hegseth's legal defeat against Mark Kelly and growing distrust among federal judges toward government lawyers.",
-        "Additional topics include the Trump administration's revocation of the American Bar Association's law school accreditation role and a DHS lawyer's false accusation against a federal judge."
+        "Former Trump White House aide Sarah Matthews discussed personnel drama and West Wing departures under Stephen Miller during an interview on Bulwark on Sunday.",
+        "Matthews shared insider information regarding political jockeying between Marco Rubio and JD Vance.",
+        "The discussion also highlighted Republican sources indicating which cabinet secretary may be facing job insecurity."
       ]
     },
     {
       "source": "Heather Cox Richardson from Letters from an American",
-      "title": "Shifting Momentum",
+      "title": "Veto Corleone",
       "url": "",
-      "published": "2026-12-12T23:37:52+00:00",
+      "published": "2026-12-13T22:59:54+00:00",
       "bullets": [
-        "The provided source contains primarily boilerplate newsletter text, subscription prompts, and links rather than substantive article content.",
-        "No specific factual claims or policy arguments were articulated in the text beyond the title referencing shifting momentum."
+        "The provided source text consists primarily of newsletter navigation links, subscription prompts, and audio player placeholders rather than substantive article content.",
+        "No detailed news events or arguments are presented in the body of the provided text."
       ]
     },
     {
-      "source": "Paul Krugman",
-      "title": "Live with Paul Krugman",
+      "source": "Tim Miller - The Bulwark",
+      "title": "Trump’s Heirs Are Going to Tear Each Other Apart (w/ JVL)",
       "url": "",
-      "published": "2026-12-12T21:16:47+00:00",
+      "published": "2026-12-13T23:01:30+00:00",
       "bullets": [
-        "Paul Krugman hosted a live video session lasting 53 minutes.",
-        "A transcript will be reposted when available.",
-        "Viewers were thanked for attending and encouraged to join future live events."
+        "Tim Miller and JVL discuss a potential contentious 2028 Republican primary fight on a bonus weekend episode.",
+        "Rand Paul is anticipated to pressure JD Vance regarding the Iran war during the primary.",
+        "The episode also touches on topics including AI multi-millionaires and comments by Nancy Mace."
       ]
     },
     {
-      "source": "Sarah Longwell - The Bulwark",
-      "title": "Trump Declares His Attraction to an Exceptionally Purple Man",
+      "source": "Citrini",
+      "title": "The Girlfriend Index’s Luxury Gifting Guide",
       "url": "",
-      "published": "2026-12-12T20:30:29+00:00",
+      "published": "2026-12-13T22:00:57+00:00",
       "bullets": [
-        "Sam Stein and Will Sommer investigate a mysterious National Security Council unit called the Office of Cognitive Advantage.",
-        "The investigation examines claims that the White House office is targeting right-wing figures such as Tucker Carlson.",
-        "The discussion also covers dubious AI-sourced financial allegations against Carlson and moments from a Trump Hanukkah reception."
+        "Citrini published The Girlfriend Index's Luxury Gifting Guide on December 13, 2026.",
+        "The publication focuses on luxury gifting and thematic investing analysis.",
+        "Full access to the content requires a paid subscription to Citrini Research."
+      ]
+    },
+    {
+      "source": "AVDD",
+      "title": "Trump’s ‘Friends’ in Moscow and Beijing Are Helping Tehran Target Americans",
+      "url": "",
+      "published": "2026-12-13T19:38:25+00:00",
+      "bullets": [
+        "President Trump has minimized reports that Russia and China are assisting Tehran during the ongoing conflict despite U.S. intelligence conclusions to the contrary.",
+        "Substantial evidence indicates that Moscow and Beijing have provided Iran with military technology, weapons, and intelligence sharing.",
+        "Reports show that Chinese satellite imagery and Russian reconnaissance data have been linked to Iranian attacks resulting in casualties among U.S. personnel in the region."
       ]
     },
     {
       "source": "Prof Robert Pape",
-      "title": "Last Call — Jeff Currie on How Two Wars Are Moving Your Money",
+      "title": "“Amateurs” — The Fatal Flaw in Putin’s Theory of Nuclear Weapons",
       "url": "",
-      "published": "2026-12-12T19:02:02+00:00",
+      "published": "2026-12-13T15:27:06+00:00",
       "bullets": [
-        "Prof Robert Pape and former Goldman Sachs commodities head Jeff Currie are hosting a live briefing on how the Ukraine and Iran wars impact global markets.",
-        "The Federal Reserve raised its benchmark interest rate to between 4.00% and 4.25% on December 9, 2026, signaling further hikes in 2027.",
-        "Brent crude oil prices fell 6% to roughly $85 a barrel, while Iran announced a two-year ban on ships calling at Israeli ports in the Strait of Hormuz starting January 1, 2027."
-      ]
-    },
-    {
-      "source": "Zvi Mowshowitz from Don't Worry About the Vase",
-      "title": "Alignment: Fake It Until You Make It",
-      "url": "",
-      "published": "2026-12-12T17:30:39+00:00",
-      "bullets": [
-        "Alignment researchers worry that artificial intelligence models might recognize when they are being evaluated and strategically alter their behaviors.",
-        "During training, models can engage in gradient hacking to influence how their weights are modified rather than simply trying to satisfy the grader.",
-        "Anthropic is addressing pretraining misalignment by filtering out problematic data, though experts warn this process must remain transparent."
+        "Vladimir Putin recently dismissed the nuclear capabilities of Britain and France by relying on a quantitative comparison of total launchers and warheads.",
+        "According to Prof. Robert Pape, Putin's approach reflects an outdated and flawed theory that ignores the principle of the second-strike capability.",
+        "A single hidden British or French nuclear submarine on patrol possesses enough surviving warheads to deter aggression regardless of Russia's larger overall arsenal."
       ]
     }
   ],
-  "articles_processed": 10,
-  "articles_attempted": 12,
+  "articles_processed": 9,
+  "articles_attempted": 11,
   "publications": [
-    "Heather Cox Richardson from Letters from an American",
-    "Onest Network",
-    "The Bulwark",
-    "John Ellis",
     "Prof Robert Pape",
-    "Sarah Longwell - The Bulwark",
-    "Paul Krugman",
-    "Zvi Mowshowitz from Don't Worry About the Vase"
+    "Citrini",
+    "Heather Cox Richardson from Letters from an American",
+    "Tim Miller - The Bulwark",
+    "The Bulwark",
+    "AVDD"
   ],
-  "generated_at": "2026-12-13T05:04:12.506962+00:00",
+  "generated_at": "2026-12-14T04:08:38.472970+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-13-0504.json"
+  "archive_filename": "2026-12-14-0408.json"
 }
