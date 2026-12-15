@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-15",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-15T10:35:21.192035+00:00",
+    "filename": "2026-12-15-1035.json",
+    "articles_processed": 17,
+    "publications": [
+      "Klement on Investing",
+      "Silver Bulletin",
+      "Prof Robert Pape",
+      "Michael Spencer and Jeff Morhous from AI Supremacy",
+      "Onest Network",
+      "ProPublica",
+      "The Bulwark",
+      "Galen Druke",
+      "Robert Reich",
+      "Heather Cox Richardson from Letters from an American",
+      "Will Sommer - The Bulwark",
+      "John Ellis",
+      "Energy Common Sense",
+      "Scott Galloway"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-14",
     "run_label": "7 AM",
     "generated_at": "2026-12-14T04:08:38.472970+00:00",
