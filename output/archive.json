@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-16",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-16T06:20:58.747658+00:00",
+    "filename": "2026-12-16-0620.json",
+    "articles_processed": 14,
+    "publications": [
+      "Scott Galloway",
+      "SCOTUSblog",
+      "JVL - The Bulwark",
+      "The Bulwark",
+      "Kasparov's Next Move",
+      "Prof Robert Pape from Escalation Trap",
+      "Heather Cox Richardson from Letters from an American"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-15",
     "run_label": "7 AM",
     "generated_at": "2026-12-15T10:35:21.192035+00:00",

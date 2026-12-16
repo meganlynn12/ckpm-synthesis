@@ -1,213 +1,170 @@
 {
-  "date": "2026-12-15",
-  "narrative_summary": "",
+  "date": "2026-12-16",
+  "narrative_summary": "Recent developments underscore mounting crises across domestic law enforcement, foreign policy, and institutional governance. In Minneapolis, state prosecutors charged a Border Patrol agent with second-degree murder following a fatal escalation against bystanders, highlighting deep-seated concerns regarding federal law enforcement culture. Concurrently, the Trump administration faced intense bipartisan criticism for hosting a self-promotional G20 summit marred by foreign policy missteps and strategic vulnerabilities, including escalating tensions with Iran in the Strait of Hormuz. On the domestic political front, ultra-right-wing House Freedom Caucus members successfully secured powerful committee leadership roles while continuing to buck party rules, even as prospective 2028 contenders like JD Vance and Marco Rubio jockey for position. Meanwhile, the Supreme Court declined to intervene in a high-profile Title IX challenge concerning transgender athletes, further fueling ongoing legal and cultural debates nationwide.",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "President Trump Fell Asleep at His Own G20 Summit",
-      "url": "https://www.thebulwark.com/p/president-trump-fell-asleep-at-his",
-      "published": "2026-12-15T03:17:45+00:00",
+      "title": "Alex Pretti’s Killer Is Charged",
+      "url": "https://www.thebulwark.com/p/emergency-triad-alex-pretti-killer-charged",
+      "published": "2026-12-16T04:23:48+00:00",
       "bullets": [
-        "President Trump hosted a G20 summit at his own golf resort featuring notable spectacles including presidential naps and a giant gold statue.",
-        "Russian President Vladimir Putin chose to skip the summit hosted by Trump.",
-        "Trump used the event to make a new attempt at pinning blame for the conflict on Ukrainian President Volodymyr Zelensky."
+        "Minnesota state prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the killing of Alex Pretti.",
+        "A second-by-second timeline of the incident shows that Ochoa escalated an apprehension into the beating and shooting of a bystander within twelve minutes.",
+        "The criminal complaint details the actions of Ochoa and fellow CBP agent Raymundo Gutierrez at the scene in Minneapolis."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "Andrew Weissmann Uncovers a Stunning New Twist in the Nvidia Scandal",
-      "url": "https://www.thebulwark.com/p/andrew-weissmann-uncovers-a-stunning",
-      "published": "2026-12-15T02:01:17+00:00",
+      "title": "Trump’s Insane G20 Speech Gets the Dramatic Reading It Deserves",
+      "url": "https://www.thebulwark.com/p/trumps-insane-g20-speech-gets-the",
+      "published": "2026-12-16T01:25:31+00:00",
       "bullets": [
-        "Andrew Weissmann discovered a previously undisclosed grand jury subpoena in Nvidia's latest financial report.",
-        "The finding raises serious questions regarding the Trump administration's handling of the Nvidia scandal.",
-        "Sarah Longwell and Andrew Weissmann also discussed a federal judge's rejection of Trump's golf course plans and DOJ fund diversions."
+        "The podcast discussed the indictment of Border Patrol agent Jesus Ochoa for the killing of Alex Pretti and what it reveals about ICE culture.",
+        "Hosts examined events from the G-20 summit, including Donald Trump's remarks about Anthropic and observations regarding administration officials and Russian representatives.",
+        "The discussion also touched on the political dynamics surrounding potential 2028 candidates JD Vance and Marco Rubio."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "‘Thots’ and Prayers at Turning Point USA",
-      "url": "https://www.thebulwark.com/p/too-hot-for-tpusa-thots-prayers-americafest-phoenix",
-      "published": "2026-12-15T01:36:19+00:00",
+      "title": "Trump’s Arch Defense Reads Like a Seventh Grader Wrote It (w/ Elliot Williams)",
+      "url": "https://www.thebulwark.com/p/former-doj-lawyer-stunned-by-trumps",
+      "published": "2026-12-15T23:21:36+00:00",
       "bullets": [
-        "Turning Point USA's AmericaFest convention in Phoenix has been overshadowed by right-wing criticism regarding the moral conduct of women associated with the organization.",
-        "Conservative critics and commentators have attacked TPUSA for featuring influencers like Emily Wilson, accusing the group of hosting individuals whose lifestyles conflict with its evangelical base.",
-        "The internal dispute highlights the ongoing tension within the modern conservative movement between appealing to religious voters and attracting younger, party-oriented demographics."
+        "Donald Trump hosted a G20 summit at his own golf resort featuring branded merchandise and a giant gold statue.",
+        "Vladimir Putin skipped the summit while Trump attempted to blame Volodymyr Zelensky for ongoing issues."
+      ]
+    },
+    {
+      "source": "The Bulwark",
+      "title": "The House GOP’s Bomb-Throwers Become the Bosses",
+      "url": "https://www.thebulwark.com/p/house-gop-bomb-throwers-become-bosses-house-freedom-caucus",
+      "published": "2026-12-15T20:04:09+00:00",
+      "bullets": [
+        "Current and former members of the ultra-right-wing House Freedom Caucus are securing key leadership roles over powerful House committees and caucuses for the 120th Congress.",
+        "Despite holding newfound leadership positions, some Freedom Caucus members continue their tradition of rebelling against party rules and leadership.",
+        "House Republicans ultimately softened proposed disciplinary rules for members who buck party leadership on procedural votes after pushback from the Freedom Caucus."
+      ]
+    },
+    {
+      "source": "The Bulwark",
+      "title": "Susan Glasser: The Grotesquery of Trump 2.0",
+      "url": "https://www.thebulwark.com/p/susan-glasser-the-grotesquery-of",
+      "published": "2026-12-15T19:39:52+00:00",
+      "bullets": [
+        "Susan Glasser and Tim Miller criticize the Trump administration's hosting of the G20 as a national humiliation characterized by interactions with Russian officials and foreign policy failures.",
+        "The discussion highlights ongoing geopolitical challenges, including Iran's continued activity in the Strait of Hormuz despite a U.S. naval blockade.",
+        "The episode also covers domestic political developments, such as Trump's high disapproval rating, legal outcomes involving James Comey, and security clearance concerns at the State Department."
+      ]
+    },
+    {
+      "source": "The Bulwark",
+      "title": "World Leaders Have Figured Out How to Deal With Trump (w/ Ed Elson)",
+      "url": "https://www.thebulwark.com/p/receipts-dec-15-substack",
+      "published": "2026-12-15T18:23:16+00:00",
+      "bullets": [
+        "Ed Elson and Catherine Rampell discussed President Trump's G-20 summit and JD Vance's recent remarks on economic inequality.",
+        "Lawmakers are preparing to question Commerce Secretary Howard Lutnick regarding his involvement in the Nvidia scandal.",
+        "Trump Media voted to merge with a nuclear fusion company after struggling to achieve profitability through its social media platform and other ventures."
+      ]
+    },
+    {
+      "source": "The Bulwark",
+      "title": "The Weasel and the Wolf",
+      "url": "https://www.thebulwark.com/p/the-weasel-and-the-wolf-vance-rubio-2028",
+      "published": "2026-12-15T17:40:56+00:00",
+      "bullets": [
+        "JD Vance and Marco Rubio are considered the two leading potential contenders for the 2028 Republican presidential nomination.",
+        "Vance faces the challenge of staying viable for sixty weeks while trailing Rubio in head-to-head polling.",
+        "Both candidates must navigate Donald Trump's potential endorsement by balancing displays of loyalty and strength without risking Trump's disfavor."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "Trump Rolls Out the Red Carpet for Putin as Ukraine Is Shut Out",
-      "url": "https://www.profgmedia.com/p/trump-rolls-out-the-red-carpet-for",
-      "published": "2026-12-15T00:42:20+00:00",
+      "title": "(Even More) Predictions",
+      "url": "https://www.profgmedia.com/p/even-more-predictions",
+      "published": "2026-12-15T21:06:00+00:00",
       "bullets": [
-        "Scott Galloway and Jessica Tarlov discuss the unclear policy agenda surrounding the U.S.-hosted G20 summit.",
-        "Vice President JD Vance promotes an economic populist agenda to major global CEOs.",
-        "Marco Rubio reportedly plans to leave his position as secretary of state in early 2027 while gaining ground in hypothetical 2028 primary polls."
+        "Scott Galloway recently went live to share his 2027 prognostications with Prof G+ subscribers.",
+        "Ed Elson and Mia Silverio are scheduled to host a live discussion regarding their outlook for the upcoming year.",
+        "An upcoming essay and a newly shared guide explore a decade of past predictions and methods for making accurate forecasts."
       ]
     },
     {
-      "source": "John Ellis",
-      "title": "Interconnected.",
-      "url": "https://substack.news-items.com/p/interconnected",
-      "published": "2026-12-15T10:30:47+00:00",
+      "source": "Scott Galloway",
+      "title": "REPLAY: Trump and Putin Put On Notice as Carney Delivers Stark Rebuke",
+      "url": "https://www.profgmedia.com/p/replay-trump-and-putin-put-on-notice",
+      "published": "2026-12-15T17:23:46+00:00",
       "bullets": [
-        "Anthropic CEO Dario Amodei stated that AI companies do not fully understand how their models work because the systems learn in a self-organizing way.",
-        "OpenAI released solutions to several major number theory puzzles, including a proof of Schanuel's conjecture that surprised mathematicians with its superhuman capability.",
-        "Senior cybersecurity executives reported that criminal and state-backed groups are using AI-powered automated hacking tools to drive a wave of high-profile data breaches."
+        "This content is a replay of the Raging Moderates livestream featuring Scott and Jessica.",
+        "The broadcast invites viewers to leave comments and subscribe for future live editions."
       ]
     },
     {
-      "source": "ProPublica",
-      "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
-      "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
-      "published": "2026-12-15T10:00:00+00:00",
+      "source": "SCOTUSblog",
+      "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls",
+      "url": "https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
+      "published": "2026-12-16T00:12:10+00:00",
       "bullets": [
-        "Alaska telecom giant GCI charges rural school districts exorbitant internet rates ranging from thousands to over $80,000 per student annually.",
-        "These high costs are largely covered by federal and state subsidies, leaving schools with little financial incentive to seek cheaper alternatives like satellite internet.",
-        "State funding rules and GCI's political influence have allowed the company to collect over $1 billion from a federal school subsidy program while boxing out competitors."
+        "The Supreme Court rejected an emergency appeal from a Washington high school female wrestler seeking to avoid competing against transgender girls.",
+        "Justices Samuel Alito and Clarence Thomas dissented from the unsigned order, arguing that the student met the requirements for interim relief under Title IX.",
+        "The underlying lawsuit challenges Washington state policies allowing transgender girls to compete on female sports teams."
       ]
     },
     {
-      "source": "Onest Network",
-      "title": "5 at 5: World leaders confront Putin at G20. Trump says \"it takes two to tango\".",
-      "url": "https://www.onestnetwork.com/5-at-5-world-leaders-confront-putin-at-g20-trump-says-it-takes-two-to-tango/",
-      "published": "2026-12-14T22:16:32+00:00",
-      "bullets": [
-        "The G20 summit in Miami highlighted divisions between Washington and international partners over trade, security, and global cooperation, with Russia's war in Ukraine dominating discussions.",
-        "Multiple world leaders directly confronted Putin over the conflict and urged him to end the war, while Putin denied it was an invasion and Trump remarked that \"it takes two to tango\" regarding negotiations.",
-        "Distinct regional priorities emerged at the summit, with African nations seeking investment and reduced financial dependency, Asian countries emphasizing predictability and growth, and European leaders linking economics to security."
-      ]
-    },
-    {
-      "source": "Michael Spencer and Jeff Morhous from AI Supremacy",
-      "title": "Claude Duet, Skydive and the path to an AI Operating System",
+      "source": "JVL - The Bulwark",
+      "title": "Emergency Triad: Alex Pretti’s Killer Is Charged",
       "url": "",
-      "published": "2026-12-15T10:30:38+00:00",
+      "published": "2026-12-16T04:23:48+00:00",
       "bullets": [
-        "The article explores the emerging scaffolding and development of an artificial intelligence operating system.",
-        "New developments include the launch of Claude Duet in 153 countries, OpenAI's Skydive real-time computer-use tool, and DeepSeek-V4.1-Flash-1214.",
-        "The authors express skepticism regarding the consumer value and data privacy trade-offs associated with real-time AI computer-use interfaces like Skydive."
+        "The state of Minnesota charged Border Patrol agent Jesus Ochoa on two counts of second-degree murder in the killing of Alex Pretti.",
+        "A detailed timeline reveals that agents escalated an encounter with bystanders within twelve minutes, culminating in the shooting of Pretti.",
+        "Bodycam footage and investigative findings show agents issuing contradictory orders, deploying pepper spray, and physically subduing Pretti before he was shot."
       ]
     },
     {
       "source": "Heather Cox Richardson from Letters from an American",
-      "title": "December 14, 2026",
+      "title": "The G20 Forum",
       "url": "",
-      "published": "2026-12-15T07:06:40+00:00",
+      "published": "2026-12-16T01:51:58+00:00",
       "bullets": [
-        "The Group of Twenty (G20) summit began its two-day meeting at Trump National Doral club in Florida, featuring a bronze and gold-leaf statue of Trump at the entrance.",
-        "President Trump broke tradition by excluding major multilateral organizations like the IMF and World Bank, inviting Russia while excluding South Africa and Ukraine.",
-        "Trump signed a trade agreement lowering tariffs on Vietnam shortly after the country fast-tracked approval for a Trump Tower project in Hanoi."
+        "The provided text is an email newsletter notification from Heather Cox Richardson titled The G20 Forum.",
+        "The content primarily consists of subscription links, podcast listening options, and social media directory links rather than substantive article text."
       ]
     },
     {
-      "source": "Klement on Investing",
-      "title": "No matter what you call it, it is just gambling",
+      "source": "Prof Robert Pape from Escalation Trap",
+      "title": "Why Is America Losing the Iran War? — What Our Leaders Are Missing",
       "url": "",
-      "published": "2026-12-15T07:00:57+00:00",
+      "published": "2026-12-15T18:49:08+00:00",
       "bullets": [
-        "Prediction markets like Polymarket fail to accurately forecast events and do not function as traditional markets.",
-        "Research analyzing millions of trades on Polymarket identified the classic favourite-longshot bias typical of gambling platforms.",
-        "Longshot bets on Polymarket resulted in significant average losses, mirroring patterns driven by loss aversion in unregulated betting environments."
+        "Prof Robert Pape is hosting a live briefing to discuss why America is losing the war with Iran and identify the strategic mistakes made by U.S. leaders.",
+        "The author warns that the current period leading up to January 3, 2027, represents the most dangerous window of escalation in the ongoing conflict.",
+        "The briefing will analyze Iran's strategy of 'death by a thousand cuts' compared to America's siege strategy."
       ]
     },
     {
-      "source": "Will Sommer - The Bulwark",
-      "title": "Too Hot for TPUSA?",
+      "source": "Kasparov's Next Move",
+      "title": "A Frontline Medic’s Experience In Ukraine",
       "url": "",
-      "published": "2026-12-15T01:36:20+00:00",
+      "published": "2026-12-15T17:41:54+00:00",
       "bullets": [
-        "State Department political appointee Joe Rittenhouse was arrested on federal charges related to leaking confidential information.",
-        "Turning Point USA's AmericaFest convention faced internal conflict as online right-wing critics accused female attendees and associates of lacking conservative morality.",
-        "The controversy highlights ongoing tensions within the conservative movement between appealing to evangelical voters and attracting younger, party-oriented demographics."
-      ]
-    },
-    {
-      "source": "Silver Bulletin",
-      "title": "SBSQ #33: Did the midterms reshape the 2028 map?",
-      "url": "",
-      "published": "2026-12-15T00:58:26+00:00",
-      "bullets": [
-        "The newsletter questions whether recent midterm elections have reshaped the 2028 Electoral College map.",
-        "It examines criticisms of the National Popular Vote Interstate Compact and its potential viability as new states adopt it.",
-        "It explores the future economic and labor impacts of automation and artificial intelligence on blue-collar versus office workers."
-      ]
-    },
-    {
-      "source": "Prof Robert Pape",
-      "title": "Iran Rising — The World’s Fourth Great Power",
-      "url": "",
-      "published": "2026-12-14T22:58:41+00:00",
-      "bullets": [
-        "Prof Robert Pape argues that ongoing conflict has propelled Iran toward becoming the world's fourth great power.",
-        "Iran's relative power in the Gulf has risen from 20 percent to an estimated 40 percent, matching the United States.",
-        "The author advocates for a realistic U.S. policy of regional balancing rather than carrying the heavy burden alone."
-      ]
-    },
-    {
-      "source": "Galen Druke",
-      "title": "Where Does The Left Go Without AOC?",
-      "url": "",
-      "published": "2026-12-14T22:13:20+00:00",
-      "bullets": [
-        "Alexandria Ocasio-Cortez chose to run for the Senate in 2028 rather than pursue a presidential bid.",
-        "The left-wing political movement has seen renewed engagement and a growing number of progressive lawmakers entering Congress during Trump's second term.",
-        "Despite having more congressional seats following recent elections, progressive lawmakers may face reduced legislative leverage due to larger overall Democratic majorities."
-      ]
-    },
-    {
-      "source": "Robert Reich",
-      "title": "How We Take On Income and Wealth Inequality with Bernie and Robert Reich",
-      "url": "",
-      "published": "2026-12-14T22:01:08+00:00",
-      "bullets": [
-        "Robert Reich and Senator Bernie Sanders hosted a live video event discussing how to address income, wealth, and political power inequalities in America.",
-        "The discussion focused on actionable steps Democrats should take when they assume control of Congress."
-      ]
-    },
-    {
-      "source": "Robert Reich",
-      "title": "“Wealth and Poverty” Class 13: The shame of education and widening inequality",
-      "url": "",
-      "published": "2026-12-14T22:00:31+00:00",
-      "bullets": [
-        "Robert Reich's lecture focuses on how schools contribute to widening wealth and poverty inequalities.",
-        "The class examines ongoing debates regarding necessary reforms in early childhood and K-12 education.",
-        "The session also addresses accessibility and organization within higher education to reduce socioeconomic disparities."
-      ]
-    },
-    {
-      "source": "Energy Common Sense",
-      "title": "Godzilla",
-      "url": "",
-      "published": "2026-12-14T21:39:58+00:00",
-      "bullets": [
-        "The World Meteorological Organization identifies the current El Niño as the strongest since modern records began in 1950.",
-        "This powerful El Niño is driving unusual weather patterns globally, including catastrophic flooding in Brazil and severe storms across the United States.",
-        "Warmer winter temperatures in the northeastern United States are expected to reduce regional demand for natural gas and heating oil."
+        "Margaryta Suvorova returned to Ukraine to serve her homeland as a frontline medic.",
+        "The featured discussion is part of a podcast episode produced by Kasparov's Next Move and Linda Chavez."
       ]
     }
   ],
-  "articles_processed": 17,
-  "articles_attempted": 20,
+  "articles_processed": 14,
+  "articles_attempted": 17,
   "publications": [
-    "Klement on Investing",
-    "Silver Bulletin",
-    "Prof Robert Pape",
-    "Michael Spencer and Jeff Morhous from AI Supremacy",
-    "Onest Network",
-    "ProPublica",
+    "Scott Galloway",
+    "SCOTUSblog",
+    "JVL - The Bulwark",
     "The Bulwark",
-    "Galen Druke",
-    "Robert Reich",
-    "Heather Cox Richardson from Letters from an American",
-    "Will Sommer - The Bulwark",
-    "John Ellis",
-    "Energy Common Sense",
-    "Scott Galloway"
+    "Kasparov's Next Move",
+    "Prof Robert Pape from Escalation Trap",
+    "Heather Cox Richardson from Letters from an American"
   ],
-  "generated_at": "2026-12-15T10:35:21.192035+00:00",
+  "generated_at": "2026-12-16T06:20:58.747658+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-15-1035.json"
+  "archive_filename": "2026-12-16-0620.json"
 }
