@@ -1,427 +1,304 @@
 {
-  "date": "2026-12-16",
-  "narrative_summary": "Simmering institutional and geopolitical tensions manifest across domestic and foreign arenas, underscored by legal accountability and shifting political landscapes. In the judicial and legislative spheres, authorities have filed murder charges against a federal agent in the death of Alex Pretti, while the Supreme Court navigates contentious cases involving voting maps, magazine bans, and executive immunity. Simultaneously, international friction deepens as U.S. relations with allies face strain over Middle East strategy and diverging approaches to the war in Ukraine. Technologically and economically, the rapid advancement of artificial intelligence and mounting cybersecurity threats continue to disrupt traditional labor markets and critical infrastructure. Across these domains, systemic challenges from institutional decay to global instability define an increasingly volatile operational environment.",
+  "date": "2026-12-17",
+  "narrative_summary": "Political friction and governance crises dominate recent developments, highlighted by Congress overwhelmingly overriding President Trump's veto of the Epstein Transparency Act in a rare bipartisan rebuke. Concurrently, the Trump administration faces mounting scrutiny over foreign policy rhetoric, regulatory rollbacks, and corporate scandals, including intense congressional pressure on Commerce Secretary Howard Lutnick and investigations surrounding Nvidia. Across the broader institutional landscape, legal challenges, environmental controversies over carbon capture, and rapid advancements in artificial intelligence signal growing systemic volatility. Together, these stories reflect a period of acute strain across political, corporate, and technological domains as established norms face intense pressure.",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "Pretti Killer Charged, JD Courts White Nationalists, Mike Johnson Gets the Boot (w/ Will Sommer & Troy Carter)",
-      "url": "https://www.thebulwark.com/p/pretti-killer-charged-jd-courts-white",
-      "published": "2026-12-16T20:23:53+00:00",
+      "title": "Epstein Will Haunt Trump Until the End of Time",
+      "url": "https://www.thebulwark.com/p/jeffrey-epstein-will-haunt-trump-until-the-end-of-time-past-present-future",
+      "published": "2026-12-17T17:59:15+00:00",
       "bullets": [
-        "State murder charges have been filed against the federal agent who shot Alex Pretti.",
-        "Will Sommer and Rep. Troy Carter join the podcast to discuss political events and media figures.",
-        "The episode covers Turning Point's AmericaFest, JD Vance's political alignment, and Louisiana politics."
+        "Congress has voted to override Donald Trump's veto of a bill compelling the release of the Epstein files.",
+        "Trump chose to veto the legislation despite knowing the veto would be easily overridden by overwhelming bipartisan majorities.",
+        "The veto and its subsequent override raise ongoing questions about what information Trump may be trying to hide regarding Epstein."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "‘Avengers: Doomsday’ Review",
-      "url": "https://www.thebulwark.com/p/avengers-doomsday-review",
-      "published": "2026-12-16T17:05:53+00:00",
+      "title": "BREAKING: House Overrides Trump’s Epstein Files Veto",
+      "url": "https://www.thebulwark.com/p/breaking-house-overrides-trumps-epstein",
+      "published": "2026-12-17T17:08:54+00:00",
       "bullets": [
-        "The Marvel Cinematic Universe has rapidly replicated the entire historical trajectory and pitfalls of comic books, including interconnected universes, escalating stakes, and character replacements.",
-        "While the multiverse allowed for new characters, it ultimately created massive complications and diminished narrative stakes by making character deaths meaningless.",
-        "Avengers: Doomsday attempts to address these storytelling fatigue issues by executing a hard reset akin to classic DC Comics events."
+        "The House voted 415-5 to override Donald Trump's veto of the Epstein Transparency Act.",
+        "This represents the first successful veto override of Trump's second term and a rare rebuke by his party.",
+        "Analysts are questioning whether the Justice Department will comply and how Trump will manage the ongoing political fallout."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "The Surprising—Well, Honestly, Shocking—Reason Rubio Is Ascendant",
-      "url": "https://www.thebulwark.com/p/surprising-well-honestly-shocking-reason-rubio-is-ascendant-vance-2028",
-      "published": "2026-12-16T17:02:25+00:00",
+      "title": "A Proud Boy, a Bodybuilder, and Nine Kilos of Meth",
+      "url": "https://www.thebulwark.com/p/proud-boy-bodybuilder-nine-kilos-meth-enrique-tarrio-brittain",
+      "published": "2026-12-17T15:57:35+00:00",
       "bullets": [
-        "Marco Rubio has transformed his public image among Republican primary voters over the past decade.",
-        "National polls show Rubio shifting from trailing JD Vance by double digits to leading him by 25 points in a prospective 2028 primary.",
-        "Recent polling data from early primary states confirms a significant political renaissance for Rubio."
+        "Actor and social media influencer Landon Brittain was charged by federal prosecutors in June with moving large amounts of methamphetamine in Los Angeles.",
+        "Brittain faces a potential ten-year mandatory minimum prison sentence for possession with intent to distribute meth.",
+        "Brittain has turned to former Proud Boys chairman Enrique Tarrio to seek a presidential pardon and avoid prison time."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "Adm. William McRaven on America’s Military Predicament in Iran | Command Post",
-      "url": "https://www.thebulwark.com/p/adm-william-mcraven-on-americas-military",
-      "published": "2026-12-16T16:59:58+00:00",
+      "title": "Who’s Left Holding the Bag When MAGA Collapses?",
+      "url": "https://www.thebulwark.com/p/whos-left-holding-the-bag-when-maga-collapses-vance-plutocrat-populist-trump-epstein-veto-lutnick-chips-zhao-corruption",
+      "published": "2026-12-17T14:32:27+00:00",
       "bullets": [
-        "Retired Admiral William McRaven stated that the current conflict with Iran has reached a stalemate and that the United States cannot achieve regime change solely through bombing.",
-        "McRaven argued that President Trump's treatment of allies has damaged America's capacity to form necessary coalitions.",
-        "He warned against the danger of relying on elite special operations forces as a simplistic solution for foreign policy challenges."
+        "President Trump's administration faced scrutiny over pro-Putin rhetoric, the veto of the Epstein Files Transparency Act, and advanced semiconductor shipments to China.",
+        "Vice President JD Vance warned corporate leaders at the G20 that failing to share prosperity would lead to socialism, while offering vague policy solutions.",
+        "The administration's economic policies, including tariffs and immigration crackdowns, have contributed to inflation and labor shortages that harm average Americans."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "The Path Out of Trumpland",
-      "url": "https://www.thebulwark.com/p/the-path-out-of-trumpland-huang-xi-putin-g20-nvidia-affairs",
-      "published": "2026-12-16T14:26:10+00:00",
+      "title": "Ethan Klein’s Messages Are Worse Than You Can Imagine | The Trio",
+      "url": "https://www.thebulwark.com/p/ethan-kleins-messages-are-worse-than",
+      "published": "2026-12-17T05:41:55+00:00",
       "bullets": [
-        "Commerce secretary nominee Howard Lutnick faces an opposition research campaign ahead of his Senate Banking Committee hearing.",
-        "While the current political moment marks a potential turning point against Trumpism, final victory over authoritarianism is not assured.",
-        "The Trump administration continues to display an affinity for foreign dictators, notably siding with Vladimir Putin at the G20."
-      ]
-    },
-    {
-      "source": "The Bulwark",
-      "title": "Israel’s New Leader Is a Military Man. Here’s Why That Matters.",
-      "url": "https://www.thebulwark.com/p/israels-new-leader-is-a-military-man-eiseknot-netanyahu",
-      "published": "2026-12-16T10:38:36+00:00",
-      "bullets": [
-        "Israeli Prime Minister Gadi Eisenkot was invited by President Donald Trump to meet at Mar-a-Lago next week after initially declining a G20 invitation.",
-        "Eisenkot and his predecessor Benjamin Netanyahu have vastly different career backgrounds, with Eisenkot serving over four decades in the military compared to Netanyahu's political and business-focused path.",
-        "Eisenkot's extensive military experience suggests he will approach national security challenges more like an officer than a politician, though his lack of political experience raises questions about his government's longevity."
+        "Tim Miller, Sam Stein, and Will Sommer discuss Laura Loomer's allegations regarding a Qatari honeypot operation targeting Trump officials.",
+        "The panel reviews newly released text messages from the Ethan Klein scandal.",
+        "The episode also covers a party video featuring Don Jr., Jordan Peterson's return at a steakhouse, and internal conflict within the Austin Young Republicans."
       ]
     },
     {
       "source": "Slow Boring",
-      "title": "Kids should do homework",
-      "url": "https://www.slowboring.com/p/kids-should-do-homework",
-      "published": "2026-12-16T11:02:19+00:00",
+      "title": "Writers, just say what you mean",
+      "url": "https://www.slowboring.com/p/writers-just-say-what-you-mean",
+      "published": "2026-12-17T11:02:43+00:00",
       "bullets": [
-        "Data from the National Assessment of Educational Progress confirms a real decline in the amount of homework assigned to students.",
-        "The reduction in homework reflects a broader post-2015 shift away from rigorous academic standards and educational performance goals.",
-        "Misinterpretations of educational research have partly driven the trend to reduce or eliminate out-of-school assignments."
+        "The internet age has made accessing information easier while making it harder to monetize the production of novel facts, leading to a net decrease in local reporting.",
+        "Opinion writing requires clear thesis statements and supported arguments, holding columnists to a standard where they must account for alternative interpretations.",
+        "Straight news articles sometimes imply negative conclusions without making a direct argument, leaving readers with an impression they cannot easily push back against."
+      ]
+    },
+    {
+      "source": "Slow Boring",
+      "title": "“The Argument” podcast, ad free: What Marx got wrong about capitalism",
+      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-what-947",
+      "published": "2026-12-17T11:02:37+00:00",
+      "bullets": [
+        "The term Marxist is frequently used in U.S. politics to describe modern left-wing politicians.",
+        "A review of The Communist Manifesto reveals that Karl Marx's actual ideas differ significantly from contemporary self-professed socialists."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "TODAY: (Even More) Predictions",
-      "url": "https://www.profgmedia.com/p/today-even-more-predictions",
-      "published": "2026-12-16T14:47:51+00:00",
+      "title": "How Nvidia’s Downfall Derailed The Stock Market",
+      "url": "https://www.profgmedia.com/p/how-nvidias-downfall-derailed-the",
+      "published": "2026-12-17T12:01:43+00:00",
       "bullets": [
-        "Scott Galloway announced his 2027 prognostications for Prof G+ subscribers.",
-        "Ed Elson and Mia Silverio are hosting a live discussion regarding Elson's outlook for the upcoming year.",
-        "Elson reportedly holds a better prediction track record than Galloway."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "How Worried Should You Be About AI and Cybersecurity?",
-      "url": "https://www.profgmedia.com/p/how-worried-should-you-be-about-ai",
-      "published": "2026-12-16T13:02:50+00:00",
-      "bullets": [
-        "Former NSA official Rob Joyce discusses how artificial intelligence is reshaping cybersecurity and encryption vulnerabilities.",
-        "The discussion highlights risks to Bitcoin, recent tech outages, and the impact of government budget cuts on national cyber defenses."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "Congress Wants to Ban Chinese Cars for 15 Years. Should They?",
-      "url": "https://www.profgmedia.com/p/congress-wants-to-ban-chinese-cars",
-      "published": "2026-12-16T12:02:36+00:00",
-      "bullets": [
-        "The House of Representatives passed the Connected Vehicle Security Act to ban Chinese-connected cars from the United States for at least 15 years.",
-        "Existing tariffs and Commerce Department rules already effectively block Chinese vehicles, but the new legislation would codify the ban into permanent law.",
-        "The proposed ban protects domestic manufacturing and national security at the direct expense of American consumers, who face higher vehicle prices as a result."
-      ]
-    },
-    {
-      "source": "Scott Galloway",
-      "title": "Why Nvidia Is Letting Customers Buy Now, Pay Later",
-      "url": "https://www.profgmedia.com/p/why-nvidia-is-letting-customers-buy",
-      "published": "2026-12-16T12:02:17+00:00",
-      "bullets": [
-        "Ed Elson and Paul Kedrosky discuss why Nvidia is allowing its largest customers to use buy-now-pay-later financing and what this indicates about the artificial intelligence sector.",
-        "Daryl Fairweather analyzes the current conditions of the housing market and provides an outlook on when improvements might occur.",
-        "Ed Elson shares his primary New Year's resolution."
+        "Ed Elson and John Foley analyze why the stock market has surrendered nearly all of its annual gains.",
+        "Jonathan Kanter discusses Google's one billion dollar FTC settlement and increasing regulation surrounding artificial intelligence.",
+        "Ed Elson proposes key questions for lawmakers to ask Howard Lutnick during his congressional hearing."
       ]
     },
     {
       "source": "John Ellis",
-      "title": "Model 7.",
-      "url": "https://substack.news-items.com/p/model-7",
-      "published": "2026-12-16T11:40:24+00:00",
+      "title": "Downriver.",
+      "url": "https://substack.news-items.com/p/downriver",
+      "published": "2026-12-17T11:11:42+00:00",
       "bullets": [
-        "Anthropic reports that its unreleased internal Model 7 is the first model to cross the automated research and development threshold.",
-        "Claude agents now outnumber Anthropic staff roughly eight to one, with tens of thousands running simultaneously.",
-        "Businesses are increasingly reducing hiring and freezing headcounts through attrition rather than conducting direct AI-driven layoffs."
+        "Health officials are struggling to contain an Ebola outbreak in the Democratic Republic of Congo, raising fears it could spread to the megacity of Kinshasa and become a global crisis.",
+        "A Chinese doctoral student's unverified claim of completely solving the JEPA artificial intelligence architecture has sparked both global excitement and caution.",
+        "A Chinese researcher used an OpenAI model to develop a theoretical non-quantum algorithm for solving a fundamental cryptographic problem, though it does not yet pose a real-world threat.",
+        "Cloudflare data indicates that internet bots now outnumber human users for the first time."
       ]
     },
     {
       "source": "ProPublica",
-      "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
-      "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
-      "published": "2026-12-16T11:30:00+00:00",
+      "title": "Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science",
+      "url": "https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture",
+      "published": "2026-12-17T18:00:00+00:00",
       "bullets": [
-        "Imprisoned defense contractor Martin Kao told the FBI that he funneled hundreds of thousands of dollars in illegal campaign contributions to U.S. Senator Brian Schatz starting in 2014.",
-        "Kao alleged that in exchange for the financial support, Schatz secured tens of millions of dollars in federal contracts for Kao's company, Navatek.",
-        "A spokesperson for Senator Schatz denied the allegations, stating that the senator complies with all campaign finance laws and never traded official actions for political support."
+        "A group of 65 prominent scientists urged the United Nations to delay new climate emissions guidelines to address fossil fuel industry influence on carbon capture science.",
+        "The researchers cited recent investigations showing that oil companies heavily invested in carbon capture to support continued fossil fuel use despite poor real-world project viability.",
+        "The scientists called on the Intergovernmental Panel on Climate Change to revamp its conflict-of-interest policies and thoroughly evaluate decades of setbacks regarding carbon capture technologies."
       ]
     },
     {
       "source": "ProPublica",
-      "title": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
-      "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation",
-      "published": "2026-12-16T11:00:00+00:00",
+      "title": "Inside Some of the Least Regulated Schools in the Country",
+      "url": "https://www.propublica.org/article/microschools-child-safety-west-virginia-arkansas",
+      "published": "2026-12-17T11:00:00+00:00",
       "bullets": [
-        "An Oklahoma legislative watchdog agency is investigating the Oklahoma Corporation Commission regarding its handling of public complaints, environmental protection, and permit issuances.",
-        "The probe follows prior journalistic investigations by The Frontier and ProPublica that highlighted widespread oil field pollution and inadequate regulatory responses.",
-        "The oversight office is expected to deliver its findings and report to a legislative committee by March 30, 2027."
+        "Microschools are experiencing a national boom as more states provide public funds for nontraditional private education.",
+        "Most states subject microschools to minimal regulation and oversight, often exempting them from basic safety and teacher qualification standards.",
+        "Investigations reveal that some taxpayer-funded microschools operate in hazardous conditions or are run by individuals with criminal records."
       ]
     },
     {
       "source": "ProPublica",
-      "title": "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy.",
-      "url": "https://www.propublica.org/article/mitch-mcconnell-senate-legacy-retired",
-      "published": "2026-12-16T10:00:00+00:00",
+      "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
+      "url": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa",
+      "published": "2026-12-17T10:30:00+00:00",
       "bullets": [
-        "Mitch McConnell entered politics inspired by an era of legislative achievement but ultimately prioritized power acquisition and partisan campaigns over policy-making.",
-        "His eighteen-year tenure as party leader contributed to the decline and near irrelevance of the Senate, leaving it vulnerable to unilateral executive actions.",
-        "McConnell concludes over four decades in the Senate leaving behind a legacy that weakened the institution he initially sought to defend."
+        "Despite a $273 million federal cleanup, recent testing data shows Omaha's soil remains laced with dangerous levels of lead near a former smelter.",
+        "The EPA never performed the same cleanup in neighboring Council Bluffs, Iowa, because officials reasoned that historical Missouri River flooding would cover or wash away contaminated soil.",
+        "Journalists and researchers found that 17 percent of tested Omaha homes near the smelter site exceeded levels that could trigger cleanup, indicating the EPA's work is incomplete."
+      ]
+    },
+    {
+      "source": "ProPublica",
+      "title": "California Depends on Volunteers to Discipline Educators. The State Provides Zero Guidelines.",
+      "url": "https://www.propublica.org/article/california-teacher-misconduct-disciplinary-guidelines",
+      "published": "2026-12-17T10:00:00+00:00",
+      "bullets": [
+        "A seven-member volunteer committee evaluates thousands of misconduct allegations against California educators with minimal time and no training.",
+        "Annual misconduct cases have increased by 30% over five years while the number of panel volunteers has remained unchanged since the 1970s.",
+        "Unlike other state licensing boards, California provides zero guidelines for how specific educator transgressions should be punished."
       ]
     },
     {
       "source": "SCOTUSblog",
-      "title": "Supreme Court to decide constitutionality of large-capacity magazine bans",
-      "url": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
-      "published": "2026-12-16T17:17:44+00:00",
+      "title": "Who writes the Supreme Court's unsigned emergency orders?",
+      "url": "https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/",
+      "published": "2026-12-17T15:00:00+00:00",
       "bullets": [
-        "The Supreme Court granted review in Davenport v. Association of New Jersey Rifle and Pistol Club to decide the constitutionality of large-capacity magazine bans.",
-        "The justices agreed to hear Department of the Interior v. Shoshone-Bannock Tribes of the Fort Hall Reservation and J.R. Simplot Co. v. Shoshone-Bannock Tribes of the Fort Hall Reservation concerning an Idaho land exchange.",
-        "Senior Judge Jeffrey Sutton was appointed as a special master in the water dispute Nebraska v. Colorado."
+        "Supreme Court emergency docket orders are typically unsigned, obscuring which justices shape the underlying legal reasoning and policy outcomes.",
+        "A statistical analysis of signed opinions reveals distinct stylistic fingerprints for individual justices, such as specific punctuation habits and citation frequencies.",
+        "These stylistic markers allow researchers to analyze the authorship of otherwise anonymous emergency orders, though some justices closely adhere to a neutral house style."
       ]
     },
     {
       "source": "SCOTUSblog",
-      "title": "Supreme Court vacates lower court ruling that found Alabama congressional map to be racially discriminatory",
-      "url": "https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/",
-      "published": "2026-12-16T16:28:58+00:00",
+      "title": "Court adds major cases to oral argument docket",
+      "url": "https://www.scotusblog.com/2026/12/court-adds-major-cases-to-oral-argument-docket/",
+      "published": "2026-12-17T14:00:00+00:00",
       "bullets": [
-        "The Supreme Court vacated a lower-court ruling that had found Alabama's 2023 congressional map to be racially discriminatory.",
-        "The court's action followed its previous decision in a Louisiana case that made it more difficult for plaintiffs to challenge maps under Section 2 of the Voting Rights Act.",
-        "Justice Ketanji Brown Jackson dissented from the ruling, arguing that the lower court's temporary decision had no continuing effect."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit",
-      "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
-      "published": "2026-12-16T15:44:45+00:00",
-      "bullets": [
-        "The Supreme Court agreed to decide whether the federal government can substitute itself for President Trump in a defamation lawsuit brought by E. Jean Carroll.",
-        "The Trump administration argues that the federal government should step in because Trump was acting in his official capacity as president when he made the statements at issue.",
-        "The justices did not act on a separate petition filed by Trump asking the court to address presidential immunity from lawsuits."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "How best to resolve the court’s latest election law case",
-      "url": "https://www.scotusblog.com/2026/12/how-best-to-resolve-the-courts-latest-election-law-case/",
-      "published": "2026-12-16T15:00:00+00:00",
-      "bullets": [
-        "The Supreme Court is reviewing an Arizona election law case involving technical interpretations of the National Voter Registration Act of 1993.",
-        "The central dispute focuses on whether Arizona's separate voter registration form, which requires documentary proof of citizenship, complies with federal requirements.",
-        "Oral arguments indicate that the justices' ideological divisions may influence the resolution of the case."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "A very DIG-y December",
-      "url": "https://www.scotusblog.com/2026/12/a-very-dig-y-december/",
-      "published": "2026-12-16T14:30:00+00:00",
-      "bullets": [
-        "The Supreme Court's December argument session featured high-profile cases on issues including AR-15 bans, the Eighth Amendment, and deportations.",
-        "During and between arguments, the justices actively debated whether to dismiss multiple cases as improvidently granted.",
-        "These discussions regarding potential dismissals are particularly notable this term due to the unusually small oral argument docket."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "SCOTUS declines to intervene in transgender athlete dispute",
-      "url": "https://www.scotusblog.com/2026/12/scotus-declines-to-intervene-in-transgender-athlete-dispute/",
-      "published": "2026-12-16T14:00:00+00:00",
-      "bullets": [
-        "The Supreme Court declined to intervene in a Washington state dispute regarding a female wrestler competing against transgender girls.",
-        "Justice Samuel Alito dissented from the decision, with Justice Clarence Thomas joining him.",
-        "Justice Elena Kagan issued an administrative stay regarding the Trump administration's effort to end Temporary Protected Status protections for Venezuelans."
+        "The Supreme Court added major new cases to its oral argument docket concerning a defamation lawsuit involving Donald Trump and the constitutionality of large-capacity magazine restrictions.",
+        "The court vacated a lower court ruling that had struck down Alabama's 2023 congressional map as racially discriminatory over a dissent from Justice Ketanji Brown Jackson.",
+        "Justice Elena Kagan issued an administrative stay pausing a lower court order that blocked the Trump administration from ending Temporary Protected Status protections for Venezuelans."
       ]
     },
     {
       "source": "Robert Reich",
-      "title": "Why We Need Medicare for All",
+      "title": "Trump’s Fall from Power",
       "url": "",
-      "published": "2026-12-16T21:02:33+00:00",
+      "published": "2026-12-17T17:30:35+00:00",
       "bullets": [
-        "Over 65 percent of the public currently supports Medicare for All due to soaring health insurance premiums, co-payments, and deductibles.",
-        "Democrats are positioned to push for Medicare for All as they will soon control Congress and nearly all campaigned on the policy.",
-        "Rising medical costs are driving renewed public demand for healthcare reform."
+        "Senate Republicans joined Democrats in grilling Commerce Secretary Howard Lutnick regarding the Nvidia chip scandal involving Jensen Huang.",
+        "House and Senate Republicans overwhelmingly voted to override Trump's veto of a bipartisan bill compelling the DOJ to release Jeffrey Epstein investigation files.",
+        "Congressional Republicans are increasingly breaking with Trump following the midterm elections, signaling a significant resurgence in legislative power and a rapid decline in presidential authority."
       ]
     },
     {
-      "source": "The Bulwark",
-      "title": "💬 New thread from The Bulwark",
+      "source": "Prof Robert Pape",
+      "title": "Israel on the Brink of Major Violence — More Dangerous Than January 6",
       "url": "",
-      "published": "2026-12-16T19:10:35+00:00",
+      "published": "2026-12-17T17:19:03+00:00",
       "bullets": [
-        "The Bulwark published a subscriber chat inviting final thoughts on departing members of the 119th Congress.",
-        "Departing lawmakers mentioned include Representatives Lauren Boebert, Steny Hoyer, and Nancy Pelosi, as well as Senators Bill Cassidy, Dick Durbin, and Mitch McConnell.",
-        "The chat also included community announcements regarding a Biloxi show and the Bulwark Book Club."
+        "Former Israeli Prime Minister Benjamin Netanyahu vowed to set the streets on fire following the formation of Gadi Eisenkot's new minority government.",
+        "Protests led by Netanyahu supporters resulted in highway shutdowns and violence directed against Arab Israelis.",
+        "Analyst Robert Pape argues that Israel's current political turmoil is more dangerous than the January 6 Capitol riot due to deep ethnic fault lines and vulnerability to civil conflict."
       ]
     },
     {
-      "source": "G. Elliott Morris | Strength In Numbers",
-      "title": "Voters want Democrats to do much more than \"just\" oppose Trump",
+      "source": "Louis-François from Learn AI Together",
+      "title": "LAI #156: Why Do Different AI Models Give the Same Answers?",
       "url": "",
-      "published": "2026-12-16T19:03:51+00:00",
+      "published": "2026-12-17T16:18:39+00:00",
       "bullets": [
-        "Voters expect congressional Democrats to do much more than simply oppose Trump.",
-        "Polling indicates that the electorate supports a surprisingly progressive policy agenda.",
-        "The 2026 Democratic midterm victory was primarily driven by high turnout among 2024 Harris voters rather than massive crossover voting."
+        "AI models evaluate a range of possible answers with assigned probabilities rather than returning a single predetermined response.",
+        "Providing three to five actual examples in prompts yields more reliable formatting, tone, and structure than relying on abstract style rules.",
+        "Recent techniques explore confidence-based routing, trained memory alternatives to RAG, secret-free API calling for agents, and running large models on single GPUs."
       ]
     },
     {
-      "source": "Open Letters, from Anne Applebaum",
-      "title": "Trump Encourages Putin to Keep Fighting",
+      "source": "Stephen Roach from Conflict",
+      "title": "Think the Unthinkable and Nationalize AI",
       "url": "",
-      "published": "2026-12-16T18:02:20+00:00",
+      "published": "2026-12-17T16:07:31+00:00",
       "bullets": [
-        "Anne Applebaum argues that President Trump promoted Russian propaganda and repeated falsehoods regarding the war in Ukraine during the G-20 summit.",
-        "The article states that Trump permitted Vladimir Putin to speak via video link while preventing Volodymyr Zelensky from attending.",
-        "Applebaum asserts that Russia is the sole aggressor and that the conflict will only conclude when Moscow ceases its military campaign."
+        "Stephen Roach argues that America's AI sector and Nvidia-centric supply chain must be nationalized due to unprecedented risks and market distortions.",
+        "The author cites massive economic imbalances, including a projected data center build-out consuming 3.6 percent of US GDP, driven by cash-negative big tech companies.",
+        "Roach highlights severe governance failures, export control enforcement issues, and extreme moral warnings from tech bosses regarding human extinction risks."
       ]
     },
     {
-      "source": "The Freedom Frequency",
-      "title": "Can Taxing Billionaires Fix Inequality?",
+      "source": "Center for Humane Technology",
+      "title": "Ask Us Anything 2026: Your Questions About Coping With AI Risk",
       "url": "",
-      "published": "2026-12-16T18:01:40+00:00",
+      "published": "2026-12-17T16:02:00+00:00",
       "bullets": [
-        "John Cochrane responds to a viewer's argument that taxing billionaires can reduce inequality, limit political influence, and raise government revenue.",
-        "Cochrane challenges the premise that concentrated wealth directly translates to political power, noting that wealthy individuals often lose elections and that crony capitalism stems from government power rather than private fortunes.",
-        "Citing historical tax rates and European models, Cochrane argues that taxing billionaires provides limited lasting revenue and that expansive welfare states rely on broad middle-class taxation."
+        "The Center for Humane Technology released an Ask Us Anything podcast episode focusing on coping with AI risk and household preparedness.",
+        "The organization announced it will publish future Ask Us Anything episodes on a rolling basis based on audience video submissions.",
+        "The Center for Humane Technology is currently hiring a Chief of Staff for Tristan Harris to manage relationships in frontier AI and AI safety."
       ]
     },
     {
-      "source": "Gabe Fleisher",
-      "title": "The New American Swing Voter",
+      "source": "Charlotte Clymer from Charlotte's Web Thoughts",
+      "title": "I Think Trump Resigns by End of Summer",
       "url": "",
-      "published": "2026-12-16T17:00:07+00:00",
+      "published": "2026-12-17T15:34:39+00:00",
       "bullets": [
-        "Election results that show massive demographic shifts can be deceiving because they often fail to distinguish between voter persuasion and changes in voter turnout.",
-        "Vice President JD Vance argued that the main problem for Republicans was persuasion, stating that voters who supported Trump in 2024 chose Democrats in 2026.",
-        "Data analytics models suggest that Democratic gains in 2026 were primarily driven by shifts in who showed up to vote rather than voters switching sides."
+        "Donald Trump vetoed the Epstein Files Transparency Act II just before the midnight deadline, despite the legislation passing overwhelmingly in both the House and Senate.",
+        "The veto forces Congress to vote on an override, which is widely expected to succeed and result in the public release of remaining investigative documents.",
+        "The author argues that Trump's politically disadvantageous veto offers no upside and may signal preparation for an eventual medical exit strategy."
       ]
     },
     {
-      "source": "AVDD",
-      "title": "AVDD Strait of Hormuz SITREP",
+      "source": "Louis-François from What's AI",
+      "title": "Don't start with an automation",
       "url": "",
-      "published": "2026-12-16T15:24:36+00:00",
+      "published": "2026-12-17T13:02:33+00:00",
       "bullets": [
-        "Economic coercion and maritime control define the Strait of Hormuz crisis, with renewed commercial shipping attacks and deteriorating economic conditions in Iran.",
-        "Iran's security chief announced orders to break the U.S. naval blockade amid worsening domestic inflation, energy shortages, and spreading student protests.",
-        "Regional hostilities persist with the interception of a Houthi cruise missile targeting Riyadh and unconfirmed reports of vessels struck in Iraqi waters."
-      ]
-    },
-    {
-      "source": "Azeem Azhar, Exponential View",
-      "title": "🚨 The cyber siren",
-      "url": "",
-      "published": "2026-12-16T13:20:01+00:00",
-      "bullets": [
-        "Governments and leaders are issuing urgent warnings regarding severe cyber attack risks to critical infrastructure and financial systems.",
-        "Major cyber intrusions are causing prolonged disruptions, such as a hack crippling Australian retailer Woolworths until 2027.",
-        "Public security warnings regarding digital disruptions have accelerated significantly in both frequency and specificity over recent months."
-      ]
-    },
-    {
-      "source": "Phillips P. OBrien from Phillips’s",
-      "title": "Congress Shows A Little Backbone",
-      "url": "",
-      "published": "2026-12-16T12:09:47+00:00",
-      "bullets": [
-        "Congress has recently shown rare pushback against the Trump administration by blocking new defense spending and stalling the National Defense Authorization Act.",
-        "Congressional Republicans failed to advance the latest defense bill, ensuring that a Democratic Congress will have final say over new military funding.",
-        "Lawmakers also intervened to block a controversial command promotion within the Pentagon as part of efforts to restore integrity to the U.S. officer corps."
-      ]
-    },
-    {
-      "source": "Zvi Mowshowitz from Don't Worry About the Vase",
-      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-      "url": "",
-      "published": "2026-12-16T12:07:11+00:00",
-      "bullets": [
-        "Dario Amodei downplayed AI misalignment and existential risks during his TIME profile and 60 Minutes interview.",
-        "Anthropic leadership is increasingly portraying AI safety as a manageable problem that only requires a bit of extra time and modest resources.",
-        "The author argues that Amodei's downplaying of these risks is dangerously mistaken and underestimates the severe threat of misaligned superintelligence."
-      ]
-    },
-    {
-      "source": "Kasparov's Next Move",
-      "title": "Democrats’ Straight White Male Boogeyman",
-      "url": "",
-      "published": "2026-12-16T12:02:16+00:00",
-      "bullets": [
-        "New Jersey Governor Mikie Sherrill stated she would be furious if the 2028 Democratic primary debate stage featured only straight white men.",
-        "The article argues that prioritizing identity over merit in politics is regressive and gives Republicans an easy attack line.",
-        "Targeting straight white men plays into the hands of the far-right manosphere by reinforcing the narrative that Democrats hate them."
+        "Avoid jumping straight into full automation by first executing the task manually in a thread.",
+        "Convert successful manual tasks into reusable skills before scheduling them to run daily or weekly.",
+        "Automate repetitive execution steps while retaining human control over core decisions, expertise, and final approvals."
       ]
     },
     {
       "source": "Paul Krugman",
-      "title": "How Europe Frustrated Trump and Putin",
+      "title": "Democrats Need Clean-Hands Rules for Family Members",
       "url": "",
-      "published": "2026-12-16T11:30:58+00:00",
+      "published": "2026-12-17T11:31:12+00:00",
       "bullets": [
-        "European leaders utilized the G20 summit to condemn Vladimir Putin and express solidarity with Ukraine despite Donald Trump excluding Ukraine from the gathering.",
-        "Europe has consistently provided crucial support that enabled Ukraine to hold the line against a larger adversary.",
-        "Ukraine's effective use of drones and successful strikes against Russian logistics have created a lopsided casualty ratio that threatens to break the Russian army first."
+        "Commerce Secretary Howard Lutnick faces scrutiny and potential impeachment threats over allegations of corruption and suppressing investigations into export control violations.",
+        "Paul Krugman argues that being less corrupt than members of the Trump administration is too low a standard for Democrats.",
+        "Democrats must enforce strict clean-hands rules regarding family members and nepotism to maintain credibility in combating political corruption."
       ]
     },
     {
-      "source": "Your Local Epidemiologist",
-      "title": "Covid-19 is taking off. Same with measles, norovirus, and other viruses.",
+      "source": "Liz Dye from Public Notice",
+      "title": "Inside the DOJ’s embarrassing Comey case implosion",
       "url": "",
-      "published": "2026-12-16T11:31:13+00:00",
+      "published": "2026-12-17T11:17:31+00:00",
       "bullets": [
-        "Infectious disease data and rising personal reports indicate that sick season has arrived, with Covid-19, norovirus, and other viruses on the rise.",
-        "Measles cases are accelerating rapidly, reaching 7,828 total cases for 2026 with outbreaks heavily concentrated in the Great Lakes region and tight-knit communities.",
-        "State and federal epidemiologists established a national standard for counting measles deaths after previous disagreements, bringing the official CDC death toll to 18 for the year."
+        "The Department of Justice case against former FBI Director James Comey in Washington collapsed after a grand jury refused to indict him and a Trump-appointed judge dismissed the case.",
+        "President Trump criticized Washington courts following the dismissal, claiming political bias prevents fair trials.",
+        "The prosecution attempted to bypass the grand jury requirement using a criminal information, which prosecutors filed to work around the statute of limitations."
       ]
     },
     {
-      "source": "Lisa Needham from Public Notice",
-      "title": "“We didn’t do anything”",
+      "source": "Heather Cox Richardson from Letters from an American",
+      "title": "December 16, 2026",
       "url": "",
-      "published": "2026-12-16T11:17:28+00:00",
+      "published": "2026-12-17T06:53:10+00:00",
       "bullets": [
-        "Border Patrol agent Jesus Ochoa has been charged with murder in the death of Alex Pretti following a lengthy investigation and months of federal stonewalling.",
-        "Minnesota officials announced the charges during a press conference, highlighting that Pretti posed no threat and was killed during a violent federal operation.",
-        "Detailed criminal complaints and reliable video evidence systematically dismantled initial claims by the Department of Homeland Security that agents acted in self-defense."
-      ]
-    },
-    {
-      "source": "Robert Reich",
-      "title": "Office Hours: Hope?",
-      "url": "https://robertreich.substack.com/p/office-hours-hope-for-2027&coupon=d77dee36",
-      "published": "2026-12-16T09:01:56+00:00",
-      "bullets": [
-        "Progressive Democrats achieved extraordinary success in recent elections as the public increasingly recognizes the threat of Trump's administration.",
-        "Widespread disillusionment persists due to worsening global challenges such as climate change, widening inequality, and the rise of authoritarianism.",
-        "Robert Reich surveyed various perspectives ranging from high hope to deep pessimism regarding America's trajectory by 2028."
+        "Trump pressured Nvidia's board to reinstate CEO Jensen Huang after Huang resigned following revelations of an affair with a woman suspected of being a Chinese spy connected to Megaspeed.",
+        "Trump asserted that the U.S. government found no evidence of unlawful conduct or national security risks regarding Huang's return.",
+        "Nvidia's late quarterly report revealed that the company received a criminal grand jury subpoena from the U.S. Attorney's Office in December 2025 concerning Megaspeed."
       ]
     }
   ],
-  "articles_processed": 36,
-  "articles_attempted": 37,
+  "articles_processed": 25,
+  "articles_attempted": 30,
   "publications": [
-    "Robert Reich",
-    "Azeem Azhar, Exponential View",
-    "ProPublica",
-    "Slow Boring",
-    "The Bulwark",
-    "Lisa Needham from Public Notice",
-    "Zvi Mowshowitz from Don't Worry About the Vase",
-    "John Ellis",
-    "Your Local Epidemiologist",
-    "Scott Galloway",
-    "Kasparov's Next Move",
-    "Open Letters, from Anne Applebaum",
-    "Paul Krugman",
+    "Louis-François from Learn AI Together",
     "SCOTUSblog",
-    "The Freedom Frequency",
-    "Gabe Fleisher",
-    "AVDD",
-    "G. Elliott Morris | Strength In Numbers",
-    "Phillips P. OBrien from Phillips’s"
+    "Louis-François from What's AI",
+    "Slow Boring",
+    "Charlotte Clymer from Charlotte's Web Thoughts",
+    "Center for Humane Technology",
+    "John Ellis",
+    "Prof Robert Pape",
+    "Paul Krugman",
+    "Stephen Roach from Conflict",
+    "Scott Galloway",
+    "Liz Dye from Public Notice",
+    "Heather Cox Richardson from Letters from an American",
+    "ProPublica",
+    "Robert Reich",
+    "The Bulwark"
   ],
-  "generated_at": "2026-12-16T21:32:16.252334+00:00",
+  "generated_at": "2026-12-17T18:13:32.346180+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-16-2132.json"
+  "archive_filename": "2026-12-17-1813.json"
 }

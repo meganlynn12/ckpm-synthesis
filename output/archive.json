@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-17",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-17T18:13:32.346180+00:00",
+    "filename": "2026-12-17-1813.json",
+    "articles_processed": 25,
+    "publications": [
+      "Louis-François from Learn AI Together",
+      "SCOTUSblog",
+      "Louis-François from What's AI",
+      "Slow Boring",
+      "Charlotte Clymer from Charlotte's Web Thoughts",
+      "Center for Humane Technology",
+      "John Ellis",
+      "Prof Robert Pape",
+      "Paul Krugman",
+      "Stephen Roach from Conflict",
+      "Scott Galloway",
+      "Liz Dye from Public Notice",
+      "Heather Cox Richardson from Letters from an American",
+      "ProPublica",
+      "Robert Reich",
+      "The Bulwark"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-16",
     "run_label": "7 AM",
     "generated_at": "2026-12-16T21:32:16.252334+00:00",
