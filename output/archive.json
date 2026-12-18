@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-18",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-18T17:59:05.553724+00:00",
+    "filename": "2026-12-18-1759.json",
+    "articles_processed": 15,
+    "publications": [
+      "The Bulwark",
+      "Paul Krugman",
+      "Slow Boring",
+      "John Ellis",
+      "Kelly Bidwell, Robert Gordon, Avi Green, Amira, and Avi Green from Can We Still Govern?",
+      "Your Local Epidemiologist",
+      "Scott Galloway",
+      "Richard Haass, Home & Away",
+      "ProPublica"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-17",
     "run_label": "7 AM",
     "generated_at": "2026-12-17T18:13:32.346180+00:00",
