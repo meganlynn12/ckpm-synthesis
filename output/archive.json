@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-20",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-20T17:37:24.983330+00:00",
+    "filename": "2026-12-20-1737.json",
+    "articles_processed": 13,
+    "publications": [
+      "Louis-François from What's AI",
+      "Prof Robert Pape from Escalation Trap",
+      "Elliott from Strength In Numbers",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "Susan J. Demas from Public Notice",
+      "The Bulwark",
+      "Azeem Azhar, Exponential View",
+      "Robert Reich",
+      "Kasparov's Next Move",
+      "John Ellis",
+      "Paul Krugman",
+      "Timothy Snyder from \\\"Thinking about...\\"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-19",
     "run_label": "7 AM",
     "generated_at": "2026-12-19T17:28:40.898447+00:00",
