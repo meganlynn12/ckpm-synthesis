@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-21",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-21T21:28:43.066640+00:00",
+    "filename": "2026-12-21-2128.json",
+    "articles_processed": 32,
+    "publications": [
+      "SCOTUSblog",
+      "Slow Boring",
+      "Aaron Rupar from Public Notice",
+      "Prof Robert Pape from Escalation Trap",
+      "Jacob Morgan",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "Galen Druke",
+      "Don Moynihan from Can We Still Govern?",
+      "Azeem Azhar, Exponential View",
+      "Silver Bulletin",
+      "ProPublica",
+      "John Ellis",
+      "Paul Krugman",
+      "AVDD",
+      "Louis-François from What's AI",
+      "Phillips P. OBrien and Julia Curlee from Phillips’s",
+      "Robert Reich",
+      "Scott Galloway",
+      "FiftyPlusOne.news",
+      "Prof Robert Pape",
+      "The Bulwark"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-20",
     "run_label": "7 AM",
     "generated_at": "2026-12-20T17:37:24.983330+00:00",
