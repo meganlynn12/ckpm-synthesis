@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-22",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-22T19:49:22.922936+00:00",
+    "filename": "2026-12-22-1949.json",
+    "articles_processed": 27,
+    "publications": [
+      "",
+      "Scott Galloway",
+      "Azeem Azhar, Exponential View",
+      "John Ellis",
+      "Paul Krugman",
+      "SCOTUSblog",
+      "Aaron Rupar from Public Notice",
+      "Slow Boring",
+      "The Bulwark",
+      "Team Kareem",
+      "Heather Cox Richardson and Liza Donnelly from Letters from an American",
+      "Charlie Cook Politics",
+      "Heather Cox Richardson from Letters from an American",
+      "ProPublica",
+      "Louie from Towards AI",
+      "Center for Humane Technology",
+      "Klement on Investing"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-21",
     "run_label": "7 AM",
     "generated_at": "2026-12-21T21:28:43.066640+00:00",
