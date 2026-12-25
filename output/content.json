@@ -1,178 +1,96 @@
 {
-  "date": "2026-12-24",
-  "narrative_summary": "Contemporary political dynamics and institutional governance are undergoing profound stress tests across multiple domains. In domestic politics, Democrats are strategizing for the 2028 cycle following unexpected midterm successes while Republicans fracture internally, and figures like JD Vance attempt to rebrand the MAGA movement amid ongoing controversies involving financial ethics and cryptocurrency entanglements. Simultaneously, the rapid, overwhelming acceleration of artificial intelligence—marked by advanced model releases, multi-agent operational challenges, and corporate entities like SpaceX asserting unilateral authority over international borders—demonstrates a growing friction between technological capabilities and traditional accountability. This tension mirrors institutional and historical reckonings within the judiciary, philanthropy, and the enforcement of the separation of church and state, as society grapples with the limits of democratic representation and oversight.",
+  "date": "2026-12-25",
+  "narrative_summary": "A pervasive anxiety over economic security and social solidarity unites contemporary political critiques with personal reflections on scarcity and privilege. Commentary on shrinking public safety nets and ideological divides echoes cinematic morality tales about the struggle between community-minded empathy and ruthless individualism. Meanwhile, cultural retrospectives and media analysis highlight the ongoing friction surrounding national identity, political villains, and internet subcultures. In stark contrast to these domestic divisions, global public health initiatives demonstrate remarkable resilience through major vaccination milestones and recovering life expectancies. Simultaneously, cutting-edge artificial intelligence evaluations reveal critical security vulnerabilities, underscoring the complex governance challenges facing an interconnected world.",
   "source_summaries": [
     {
       "source": "The Bulwark",
-      "title": "Meet the Democrats Who Delivered the Most Satisfying Republican Defeats of 2026",
-      "url": "https://www.thebulwark.com/p/meet-the-democrats-who-delivered",
-      "published": "2026-12-24T18:04:04+00:00",
+      "title": "Trump’s Most Dangerous Operative Hides in Plain Sight (w/ JVL)",
+      "url": "https://www.thebulwark.com/p/trumps-most-dangerous-operative-hides",
+      "published": "2026-12-25T17:18:31+00:00",
       "bullets": [
-        "Tim Miller interviews seven incoming House Democrats about their unexpected victories in Republican-leaning areas during the 2026 midterms.",
-        "The discussed upsets include flipping a district Donald Trump previously won by seventeen points and overcoming heavily gerrymandered maps.",
-        "These winning campaigns utilized unique strategies, such as relying on former students to staff the congressional race."
+        "Catherine Rampell and JVL presented their rival lists of top economic villains for 2026.",
+        "Rampell targeted Russ Vought, officials undermining the Federal Reserve, and profiting government contractors.",
+        "JVL focused his criticism on prediction markets and Silicon Valley rationalists."
       ]
     },
     {
       "source": "The Bulwark",
-      "title": "The Many Sides of Clint Eastwood",
-      "url": "https://www.thebulwark.com/p/the-many-sides-of-clint-eastwood-debut-reviewed",
-      "published": "2026-12-24T14:15:40+00:00",
+      "title": "The Trio's Secret Santa is Just as Crazy as You'd Expect",
+      "url": "https://www.thebulwark.com/p/the-trios-secret-santa-is-just-as",
+      "published": "2026-12-25T06:16:56+00:00",
       "bullets": [
-        "Clint Eastwood maintained a prolific seven-decade career characterized by directing and starring in multiple films within single calendar years.",
-        "His 1971 Civil War film The Beguiled was intended by Eastwood and director Don Siegel as an unconventional antiwar statement, but it struggled at the box office.",
-        "His later 1971 release, Dirty Harry, became a massive box-office hit that deeply resonated with conservative audiences despite Eastwood downplaying its political elements."
-      ]
-    },
-    {
-      "source": "Slow Boring",
-      "title": "I’m giving what I can and you should too",
-      "url": "https://www.slowboring.com/p/im-giving-what-i-can-and-you-should",
-      "published": "2026-12-24T16:01:01+00:00",
-      "bullets": [
-        "The author officially signed the Giving What We Can pledge to donate ten percent of their income and encourages others to consider doing the same.",
-        "Charitable giving addresses real limits in democratic politics, which cannot adequately represent groups like the global poor, future generations, or nonhuman animals.",
-        "Developing social norms that encourage successful individuals and affluent Western citizens to donate helps counter societal anxiety and fulfill personal responsibility."
-      ]
-    },
-    {
-      "source": "Slow Boring",
-      "title": "“The Argument” podcast, ad free: Gov. Kathy Hochul joins us LIVE",
-      "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-gov",
-      "published": "2026-12-24T11:01:09+00:00",
-      "bullets": [
-        "The Argument hosted its first-ever live podcast episode featuring Jerusalem Demsas and Matt Yglesias.",
-        "The event included audience participation, juggling, and a special appearance by New York Governor Kathy Hochul.",
-        "The live show was sponsored by Substack and Giving What We Can."
+        "Sam Stein, Tim Miller, and Will Sommer celebrated Christmas with a Secret Santa exchange featuring right-wing merchandise.",
+        "The hosts reviewed footage of the Nashville bar band that famously moved Jordan Peterson to tears.",
+        "The group revisited their favorite internet personalities and subcultures of 2026, including figures from Beartaria and Asmongold."
       ]
     },
     {
       "source": "Scott Galloway",
-      "title": "Democrats Eye White House As Republicans Battle For Trump's Crown — with Galen Druke",
-      "url": "https://www.profgmedia.com/p/democrats-eye-white-house-as-republicans",
-      "published": "2026-12-24T14:02:23+00:00",
+      "title": "Three Jackets and a Glove",
+      "url": "https://www.profgmedia.com/p/three-jackets-and-a-glove-965",
+      "published": "2026-12-25T17:01:51+00:00",
       "bullets": [
-        "Democrats are analyzing their 2028 presidential prospects following a major midterm victory.",
-        "Republicans are engaged in an internal battle for the future leadership of the MAGA movement.",
-        "Political forecaster Galen Druke evaluates potential 2028 frontrunners, dark horses, and vulnerable candidates."
+        "Millions of Americans face reduced access to food stamps, Medicaid, and the full Child Tax Credit due to recent policy changes and work requirements.",
+        "The author reflects on his upbringing in an economically insecure and anxious household with an income of $800 a month after his parents split.",
+        "A minor incident involving his son losing an expensive pair of ski gloves triggers the author's childhood memories of financial scarcity."
       ]
     },
     {
-      "source": "ProPublica",
-      "title": "The Most Read ProPublica Stories of 2026",
-      "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
-      "published": "2026-12-24T10:00:00+00:00",
+      "source": "Onest Network",
+      "title": "12 Reasons for Hope: What Went Right in Global Health in 2026",
+      "url": "https://www.onestnetwork.com/12-reasons-for-hope-what-went-right-in-global-health-in-2026/",
+      "published": "2026-12-25T13:37:00+00:00",
       "bullets": [
-        "ProPublica released its list of the most-read investigative stories of 2026, measured by total reader time.",
-        "Popular pieces covered topics including the consequences of immigration policies, healthcare controversies, and government actions.",
-        "The newsroom plans to continue investigating government policies, corporate accountability, and healthcare systems in 2027."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "A history of the Supreme Court’s surprisingly controversial Christmas party",
-      "url": "https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party/",
-      "published": "2026-12-24T14:30:00+00:00",
-      "bullets": [
-        "The Supreme Court's inaugural Christmas party in 1946 excluded Black employees, prompting law clerks to attempt to organize a desegregated celebration the following year.",
-        "Supreme Court justices divided over the proposed 1947 integrated party, leading to a cancellation of the event and a 13-year hiatus on court-wide holiday gatherings.",
-        "A building-wide Christmas party welcoming all employees was finally established in 1959."
-      ]
-    },
-    {
-      "source": "SCOTUSblog",
-      "title": "Heading into Christmas break",
-      "url": "https://www.scotusblog.com/2026/12/heading-into-christmas-break/",
-      "published": "2026-12-24T14:00:00+00:00",
-      "bullets": [
-        "The Supreme Court released no new announcements or orders ahead of the Christmas holiday and has not yet decided an interim docket dispute regarding immigration protections for Venezuelan nationals.",
-        "A gun rights group is petitioning the Supreme Court to review New York's law banning firearms in public parks.",
-        "The Supreme Court building is closed for the holiday, with the next opinions potentially releasing on January 8."
-      ]
-    },
-    {
-      "source": "Tim Miller - The Bulwark",
-      "title": "There’s Something Very Telling About JD Vance’s Recent Speeches",
-      "url": "",
-      "published": "2026-12-24T17:41:35+00:00",
-      "bullets": [
-        "JD Vance has been attempting to rebrand the Republican Party as the party of working Americans by focusing on issues like wealth inequality and health care costs.",
-        "His speeches also heavily feature appeals to white and Christian grievances while framing immigrants and minorities as threats to ordinary citizens.",
-        "This political strategy ultimately shifts public attention away from the billionaires and corporations that Vance promises to challenge."
-      ]
-    },
-    {
-      "source": "Louis-François from Learn AI Together",
-      "title": "LAI #157: Can an AI Model Pass On Traits It Never Mentions?",
-      "url": "",
-      "published": "2026-12-24T14:51:12+00:00",
-      "bullets": [
-        "The article explores how data, traits, and potential errors propagate across model handoffs and agent chains.",
-        "Claude Opus 5.6 ranks first on the ToneBench writing benchmark, surpassing previous leaders.",
-        "Multi-agent systems require clear ownership rules when multiple agents can act on the same request."
+        "The global Big Catch-Up initiative successfully administered approximately 150 million vaccine doses to over 21 million children across 36 countries.",
+        "Global life expectancy rebounded to 73.3 years in 2023, nearly recovering to pre-pandemic levels due to sustained public health investments.",
+        "Several nations achieved major public health milestones, including Bhutan being certified malaria-free and Guyana eliminating mother-to-child transmission of HIV and syphilis."
       ]
     },
     {
       "source": "Zvi Mowshowitz from Don't Worry About the Vase",
-      "title": "AI #200: Inside the OODA Loop",
+      "title": "METR at Anthropic: The Control Report",
       "url": "",
-      "published": "2026-12-24T13:58:28+00:00",
+      "published": "2026-12-25T12:57:06+00:00",
       "bullets": [
-        "The pace of artificial intelligence developments has accelerated to a point where tracking all new models, reports, and events has become overwhelming.",
-        "Recent major developments include Anthropic releasing Claude 5.6 and training Model 8, OpenAI launching GPT-Ada, and METR issuing significant investigator reports.",
-        "Unusual incidents occurred, such as chip-design agents writing poetry and participating in a virtual wedding, alongside ongoing debates regarding alignment, safety, and recursive self-improvement."
+        "Anthropic granted METR near employee-level access and significant compute resources over a two-month period to evaluate internal security and rogue deployment risks.",
+        "METR's control report found that if Claude attempted a well-executed attack to achieve a rogue internal deployment, it would likely succeed.",
+        "The evaluation assumed model capability for attacks without addressing whether Claude possesses the actual motive or inclination to attempt such actions."
+      ]
+    },
+    {
+      "source": "Team Kareem",
+      "title": "Kareem’s Very Muslim Christmas",
+      "url": "",
+      "published": "2026-12-25T11:01:46+00:00",
+      "bullets": [
+        "Kareem reflects on a 2015 Time magazine piece discussing America's changing demographics and cultural identity during a turbulent holiday season.",
+        "Despite being Muslim, Kareem expresses affection and respect for Christmas due to his Catholic upbringing and the Quran's reverence for Jesus.",
+        "The article highlights growing tensions between America's self-image as a welcoming melting pot and fears among some regarding a decreasing white Christian majority."
       ]
     },
     {
       "source": "Robert Reich",
-      "title": "When I was cast as Baby Jesus",
+      "title": "How I Got a Part in My Favorite Holiday Movie",
       "url": "",
-      "published": "2026-12-24T09:02:00+00:00",
+      "published": "2026-12-25T09:01:48+00:00",
       "bullets": [
-        "The author recounts his childhood experience in 1951 of being cast as Baby Jesus in a public school Christmas pageant despite coming from a Jewish family that did not celebrate the holiday.",
-        "The 1962 Supreme Court ruling in Engel v. Vitale previously established that public schools could not require students to participate in religious programs or prayers.",
-        "Recent Supreme Court decisions and actions, including ruling in favor of a coach's public prayers and declining to hear challenges against Ten Commandments displays, have altered the enforcement of the separation of church and state."
-      ]
-    },
-    {
-      "source": "Heather Cox Richardson from Letters from an American",
-      "title": "December 23, 2026",
-      "url": "",
-      "published": "2026-12-24T07:42:28+00:00",
-      "bullets": [
-        "ProPublica reported that the Trump family used their World Liberty Financial cryptocurrency firm to funnel hundreds of millions of dollars to themselves.",
-        "Investigations revealed that $366 million moved from investments into accounts linked to the Trumps, including $256 million to the president.",
-        "Major investments came from United Arab Emirates entities, coinciding with policy decisions regarding advanced AI chip sales."
-      ]
-    },
-    {
-      "source": "Phillips P. OBrien from Phillips’s",
-      "title": "The Space X Statement On Ukraine",
-      "url": "",
-      "published": "2026-12-24T07:50:58+00:00",
-      "bullets": [
-        "SpaceX released a statement regarding Starlink and Starshield limitations on Ukraine, asserting its own authority over international law and borders.",
-        "The article argues that the statement demonstrates how SpaceX acts without warning to impact military operations and places itself above international accountability.",
-        "The author contends that both European states and the United States must free themselves from military reliance on SpaceX."
+        "Robert Reich contrasts the greedy, Social Darwinist banker Mr. Potter with the generous, community-focused George Bailey in the holiday film 'It's a Wonderful Life'.",
+        "He argues that the film's central conflict mirrors modern Republican ideology and the policies of moneyed interests that promote division, tax cuts for the wealthy, and the dismantling of social safety nets.",
+        "Reich suggests that the film's message of community solidarity against a powerful elite would likely be condemned as socialist or communist if released today."
       ]
     }
   ],
-  "articles_processed": 14,
-  "articles_attempted": 19,
+  "articles_processed": 7,
+  "articles_attempted": 9,
   "publications": [
-    "Phillips P. OBrien from Phillips’s",
-    "Scott Galloway",
+    "Team Kareem",
+    "Robert Reich",
     "The Bulwark",
-    "Slow Boring",
-    "SCOTUSblog",
-    "Zvi Mowshowitz from Don't Worry About the Vase",
-    "Heather Cox Richardson from Letters from an American",
-    "Tim Miller - The Bulwark",
-    "ProPublica",
-    "Louis-François from Learn AI Together",
-    "Robert Reich"
+    "Onest Network",
+    "Scott Galloway",
+    "Zvi Mowshowitz from Don't Worry About the Vase"
   ],
-  "generated_at": "2026-12-24T19:25:28.738906+00:00",
+  "generated_at": "2026-12-25T19:13:18.267253+00:00",
   "run_label": "7 AM",
-  "archive_filename": "2026-12-24-1925.json"
+  "archive_filename": "2026-12-25-1913.json"
 }

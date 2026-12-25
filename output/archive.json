@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-25",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-25T19:13:18.267253+00:00",
+    "filename": "2026-12-25-1913.json",
+    "articles_processed": 7,
+    "publications": [
+      "Team Kareem",
+      "Robert Reich",
+      "The Bulwark",
+      "Onest Network",
+      "Scott Galloway",
+      "Zvi Mowshowitz from Don't Worry About the Vase"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-24",
     "run_label": "7 AM",
     "generated_at": "2026-12-24T19:25:28.738906+00:00",
