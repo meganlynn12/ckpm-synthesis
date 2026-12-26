@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-26",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-26T17:55:51.759117+00:00",
+    "filename": "2026-12-26-1755.json",
+    "articles_processed": 12,
+    "publications": [
+      "Sarah Longwell - The Bulwark",
+      "Heather Cox Richardson from Letters from an American",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "Phillips P. OBrien from Phillips’s",
+      "Azeem Azhar, Exponential View",
+      "Louis-François from What's AI",
+      "Aaron Rupar from Public Notice",
+      "Robert Reich",
+      "Louie from Towards AI",
+      "Kasparov's Next Move",
+      "AVDD"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-25",
     "run_label": "7 AM",
     "generated_at": "2026-12-25T19:13:18.267253+00:00",

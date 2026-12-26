@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-26",
+  "narrative_summary": "Geopolitical friction and strategic overreach define the current international landscape, underscored by debates over appeasement in Eastern Europe and escalating maritime and military threats in the Middle East. Concurrently, domestic political challenges to the administration mount as bipartisan support for microchip export controls exposes cracks in executive influence, even as aggressive foreign policy postures threaten new conflicts. In the technological sphere, rapid advancements in artificial intelligence bring both immense promise for accelerating scientific discovery and acute governance challenges regarding safety and supervision. Together, these threads reveal a world grappling with systemic friction, where the pace of technological capability increasingly outstrips institutional and political control.",
+  "source_summaries": [
+    {
+      "source": "Zvi Mowshowitz from Don't Worry About the Vase",
+      "title": "METR at Anthropic: The Misalignment Report",
+      "url": "",
+      "published": "2026-12-26T17:48:48+00:00",
+      "bullets": [
+        "Anthropic permitted METR to place embedded evaluators with near employee-level access inside the company for a two-and-a-half-month period.",
+        "The evaluation produced alignment and control reports assessing plausible worst-case misaligned actions of models like Mythos 5.2 and Model 4.",
+        "The findings revealed that technical staff struggle to maintain effective supervision over rapidly advancing ensembles of Claude instances."
+      ]
+    },
+    {
+      "source": "Robert Reich",
+      "title": "What to do on a rainy holiday weekend?",
+      "url": "",
+      "published": "2026-12-26T17:23:56+00:00",
+      "bullets": [
+        "Robert Reich announced that his documentary film \"The Last Class,\" which covers his final semester teaching undergraduate students, is now available to watch for free on YouTube.",
+        "Directed by Elliot Kirschner and produced by Heather Lofthouse, the film explores themes related to education, the arc of life, and generational legacy.",
+        "Reich encouraged viewers to share the movie with friends, family, teachers, and students during the holiday weekend."
+      ]
+    },
+    {
+      "source": "AVDD",
+      "title": "AVDD Strait of Hormuz SITREP",
+      "url": "",
+      "published": "2026-12-26T16:39:08+00:00",
+      "bullets": [
+        "Economic coercion and intensified attacks on commercial shipping in the Strait of Hormuz are threatening the recovery of Gulf oil exports.",
+        "Iraq raised its nationwide military and security readiness to the highest level following threats from the Iran-backed militia Kataib Hezbollah.",
+        "Regional hostilities escalated further as a Houthi cruise missile targeted at Riyadh was intercepted and fighting continued across Yemen and Iraq."
+      ]
+    },
+    {
+      "source": "Louie from Towards AI",
+      "title": "We didn't plan a Boxing Day sale...",
+      "url": "",
+      "published": "2026-12-26T16:11:35+00:00",
+      "bullets": [
+        "Towards AI is offering a 30 percent discount on the entire Towards AI Academy for Boxing Day.",
+        "The promotion uses the discount code boxingday30 and is valid for two days only.",
+        "The discount applies to courses such as Agents Engineering and the holiday mentorship package."
+      ]
+    },
+    {
+      "source": "Sarah Longwell - The Bulwark",
+      "title": "Sarah Longwell Looks Back at the Year Everything Changed",
+      "url": "",
+      "published": "2026-12-26T14:06:15+00:00",
+      "bullets": [
+        "Sarah Longwell reviewed four of her favorite Focus Group conversations from 2026.",
+        "The discussions covered America's conspiracy culture, historical perspectives on hope, and Susan Collins losing longtime supporters.",
+        "Nate Silver joined to discuss historic midterm results and the future of the GOP."
+      ]
+    },
+    {
+      "source": "Louis-François from What's AI",
+      "title": "30% off everything AI engineering. Just for the next 48 hours.",
+      "url": "",
+      "published": "2026-12-26T14:10:51+00:00",
+      "bullets": [
+        "Towards AI is offering a 30% discount on the entire Towards AI Academy for a limited 48-hour period.",
+        "The promotion applies to all AI engineering courses and mentorship programs using the promo code boxingday30.",
+        "The offer includes a 30-day money-back guarantee for new enrollments."
+      ]
+    },
+    {
+      "source": "Kasparov's Next Move",
+      "title": "Schooling an IR Professor on Ukraine",
+      "url": "",
+      "published": "2026-12-26T12:02:04+00:00",
+      "bullets": [
+        "A retired military officer critiques international relations professor Michael Desch's proposal for the West to offer concessions and settle with Russia.",
+        "Desch's strategy involves encouraging Ukraine to surrender territory, halting NATO expansion, and lifting sanctions on Moscow.",
+        "The article argues that appeasing Russia and allowing borders to change by force undermines global security and America's long-term interests."
+      ]
+    },
+    {
+      "source": "Azeem Azhar, Exponential View",
+      "title": "🔮 Why AI might reverse the science slowdown",
+      "url": "",
+      "published": "2026-12-26T11:43:44+00:00",
+      "bullets": [
+        "Scientific discovery has slowed down and become more expensive in recent decades due to silos, slow experiments, and increasing complexity.",
+        "Artificial intelligence can help reverse this slowdown by mapping vast amounts of scientific literature to connect isolated knowledge across different domains."
+      ]
+    },
+    {
+      "source": "Aaron Rupar from Public Notice",
+      "title": "Is Trump about to start another war?",
+      "url": "",
+      "published": "2026-12-26T11:17:26+00:00",
+      "bullets": [
+        "Donald Trump is reportedly weighing potential military action against Cuba while simultaneously aligning with Vladimir Putin regarding Ukraine.",
+        "Despite campaigning on promises to end forever wars, Trump's foreign policy has involved military engagements in Iran and Venezuela.",
+        "Critics argue that aggressive U.S. interventions and pro-Russian biases risk triggering new international conflicts."
+      ]
+    },
+    {
+      "source": "Robert Reich",
+      "title": "Happy Boxing Day | The Coffee Klatch for Saturday, December 26, 2026",
+      "url": "",
+      "published": "2026-12-26T09:01:44+00:00",
+      "bullets": [
+        "Robert Reich and guests Heather Lofthouse and Michael Lahanas-Calderón hosted a Boxing Day episode of The Coffee Klatch on December 26, 2026.",
+        "The discussion covered a review of 2026, favorite Christmas movies, holiday presents, and distinctions between avarice and greed.",
+        "The participants also shared their New Year's resolutions and expectations for the upcoming 120th Congress."
+      ]
+    },
+    {
+      "source": "Phillips P. OBrien from Phillips’s",
+      "title": "Trump Threw In The Towel On Christmas Eve",
+      "url": "",
+      "published": "2026-12-26T08:01:06+00:00",
+      "bullets": [
+        "President Trump signed the Export Controls Modernization Act of 2026 on Christmas Eve despite his strong opposition to the legislation.",
+        "The unanimous congressional support for the microchip restriction bill highlights a weakening of Trump's political hold over the Republican Party.",
+        "Trump opposed the measure out of concern for his family's stock market investments and a desire to avoid escalating tensions with China."
+      ]
+    },
+    {
+      "source": "Heather Cox Richardson from Letters from an American",
+      "title": "December 25, 2026",
+      "url": "",
+      "published": "2026-12-26T04:52:43+00:00",
+      "bullets": [
+        "The publication is a daily letter by Heather Cox Richardson dated December 25, 2026.",
+        "The author shared a holiday image taken by her friend James Root.",
+        "The author noted that she will return with regular content the following day."
+      ]
+    }
+  ],
+  "articles_processed": 12,
+  "articles_attempted": 15,
+  "publications": [
+    "Sarah Longwell - The Bulwark",
+    "Heather Cox Richardson from Letters from an American",
+    "Zvi Mowshowitz from Don't Worry About the Vase",
+    "Phillips P. OBrien from Phillips’s",
+    "Azeem Azhar, Exponential View",
+    "Louis-François from What's AI",
+    "Aaron Rupar from Public Notice",
+    "Robert Reich",
+    "Louie from Towards AI",
+    "Kasparov's Next Move",
+    "AVDD"
+  ],
+  "generated_at": "2026-12-26T17:55:51.759117+00:00",
+  "run_label": "7 AM",
+  "archive_filename": "2026-12-26-1755.json"
+}
