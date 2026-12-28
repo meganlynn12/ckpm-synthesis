@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-28",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-28T23:12:39.560025+00:00",
+    "filename": "2026-12-28-2312.json",
+    "articles_processed": 35,
+    "publications": [
+      "Ruth Ben-Ghiat from Lucid",
+      "Jacob Morgan",
+      "Adam Grant, Granted",
+      "ProPublica",
+      "Paul Krugman",
+      "Galen Druke",
+      "Silver Bulletin",
+      "Don Moynihan from Can We Still Govern?",
+      "Azeem Azhar, Exponential View",
+      "The Bulwark",
+      "Heather Cox Richardson from Letters from an American",
+      "Scott Galloway",
+      "Aaron Rupar from Public Notice",
+      "Robert Reich",
+      "SCOTUSblog",
+      "Slow Boring",
+      "Phillips P. OBrien and Mykola Bielieskov from Phillips’s",
+      "Tim Miller - The Bulwark",
+      "Richard Haass, Home & Away",
+      "Stephen Roach from Conflict",
+      "Kasparov's Next Move",
+      "Prof Robert Pape",
+      "Zvi Mowshowitz from Don't Worry About the Vase"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-27",
     "run_label": "7 AM",
     "generated_at": "2026-12-27T18:21:40.330476+00:00",
