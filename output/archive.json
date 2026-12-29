@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-29",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-29T20:38:39.097621+00:00",
+    "filename": "2026-12-29-2038.json",
+    "articles_processed": 22,
+    "publications": [
+      "Scott Galloway",
+      "",
+      "Prof Robert Pape",
+      "SCOTUSblog",
+      "Phillips P. OBrien from Phillips’s",
+      "The Bulwark",
+      "Slow Boring",
+      "Team Kareem",
+      "Robert Reich",
+      "Paul Krugman",
+      "Aaron Rupar from Public Notice",
+      "ProPublica"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-28",
     "run_label": "7 AM",
     "generated_at": "2026-12-28T23:12:39.560025+00:00",
