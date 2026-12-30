@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-30",
+    "run_label": "7 AM",
+    "generated_at": "2026-12-30T23:31:31.868491+00:00",
+    "filename": "2026-12-30-2331.json",
+    "articles_processed": 25,
+    "publications": [
+      "The Bulwark",
+      "",
+      "Silver Bulletin",
+      "Scott Galloway",
+      "John Ellis from Political News Items",
+      "Louie from Towards AI",
+      "Liz Dye from Public Notice",
+      "ProPublica",
+      "Prof Robert Pape from Escalation Trap",
+      "Paul Krugman",
+      "SCOTUSblog",
+      "Sarah Longwell - The Bulwark",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "Jon Haidt from After Babel",
+      "Ruth Ben-Ghiat from Lucid",
+      "Charlotte Clymer from Charlotte's Web Thoughts",
+      "Robert Reich"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-29",
     "run_label": "7 AM",
     "generated_at": "2026-12-29T20:38:39.097621+00:00",
