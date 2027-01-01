@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-01",
+    "run_label": "7 AM",
+    "generated_at": "2027-01-01T20:41:18.422607+00:00",
+    "filename": "2027-01-01-2041.json",
+    "articles_processed": 9,
+    "publications": [
+      "Elliott from Strength In Numbers",
+      "ProPublica",
+      "Zvi Mowshowitz from Don't Worry About the Vase",
+      "Sarah and JVL - The Bulwark",
+      "The Bulwark",
+      "Paul Krugman",
+      "Susan J. Demas from Public Notice",
+      "Heather Cox Richardson from Letters from an American",
+      "Robert Reich"
+    ],
+    "manual": false
+  },
+  {
     "date": "2026-12-31",
     "run_label": "7 AM",
     "generated_at": "2026-12-31T20:25:32.364185+00:00",
